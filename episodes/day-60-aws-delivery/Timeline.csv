@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Automated Java Delivery to AWS,0,30,Hook,Welcome to Day 60 of Java in Fifteen Minutes with Build with Posh. Today: Deliver a tested image using OIDC and verify or roll back the service.
+2,Learning objectives,30,70,Concept,Deliver a tested image using OIDC and verify or roll back the service.
+3,Where this fits,70,115,Concept,The final workflow connects the verified code to controlled AWS delivery. It runs manually from main and uses the lab environment. OIDC obtains temporary AWS credentials through the scoped role; no long-lived access key is placed in the repository.
+4,The core model,115,180,Concept,"A unique commit/run/attempt tag avoids collisions in the immutable ECR repository. The script tests before publishing, resolves the digest, registers a task revision and verifies exact revision plus health. The prior definition is saved in the workflow summary. Rollback selects that known revision and must be followed by health verification. The API still simulates business deployments; the pipeline deploys the course API itself."
+5,Demo setup,180,220,Demonstration,Configure lab environment variables from stack outputs and protect main/environment access.
+6,Configure lab environment variables from stack outputs and protect main/environment access.,220,265,Demonstration,Run the manual workflow and trace tests → ECR digest → ECS revision.
+7,Read the input,265,305,Demonstration,"Verify the service, record evidence and rehearse a rollback to the saved revision."
+8,Trace the operation,305,350,Demonstration,Configure lab environment variables from stack outputs and protect main/environment access.
+9,Run the manual workflow and trace tests → ECR digest → ECS revision.,350,390,Demonstration,Run the manual workflow and trace tests → ECR digest → ECS revision.
+10,Inspect the result,390,435,Demonstration,"Verify the service, record evidence and rehearse a rollback to the saved revision."
+11,Change one value,435,480,Demonstration,Configure lab environment variables from stack outputs and protect main/environment access.
+12,Demonstrate the common mistake,480,515,Demonstration,Run the manual workflow and trace tests → ECR digest → ECS revision.
+13,Restore the working demo,515,540,Demonstration,Deliver a tested image using OIDC and verify or roll back the service.
+14,The challenge outcome,540,560,Guided challenge,"Release a small verified application change, record commit/image/task identities, and demonstrate a health-checked rollback plan."
+15,Challenge acceptance criteria,560,600,Guided challenge,"Release a small verified application change, record commit/image/task identities, and demonstrate a health-checked rollback plan."
+16,Hint: locate the change,600,645,Guided challenge,"Release a small verified application change, record commit/image/task identities, and demonstrate a health-checked rollback plan."
+17,Hint: preserve the contract,645,685,Guided challenge,"Release a small verified application change, record commit/image/task identities, and demonstrate a health-checked rollback plan."
+18,Challenge self-check,685,720,Guided challenge,OIDC trust is restricted to the intended repository and lab environment.; Tests finish before publication.; Running revision and digest match the intended release.; Rollback evidence and cleanup status are recorded.
+19,Solution implementation,720,760,Solution,OIDC trust is restricted to the intended repository and lab environment.; Tests finish before publication.; Running revision and digest match the intended release.; Rollback evidence and cleanup status are recorded.
+20,Solution expected behavior,760,805,Solution,OIDC trust is restricted to the intended repository and lab environment.; Tests finish before publication.; Running revision and digest match the intended release.; Rollback evidence and cleanup status are recorded.
+21,Boundary and failure checks,805,840,Solution,OIDC trust is restricted to the intended repository and lab environment.; Tests finish before publication.; Running revision and digest match the intended release.; Rollback evidence and cleanup status are recorded.
+22,Recap,840,875,Recap and closing,Deliver a tested image using OIDC and verify or roll back the service.
+23,Course completion and independent extension,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Course completion and independent extension.

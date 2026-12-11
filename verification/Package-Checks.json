@@ -1,0 +1,18 @@
+{
+  "lesson_folders": 30,
+  "required_written_files_per_lesson": [
+    "README.md",
+    "Student-Challenge.md",
+    "Reference-Solution.md",
+    "Expected-Results.md",
+    "Recording-Plan.md",
+    "Instructor-Checks.md",
+    "Timeline.csv"
+  ],
+  "local_markdown_links_checked": 701,
+  "broken_local_links": 0,
+  "timelines_checked": 30,
+  "teaching_slides_per_timeline": 23,
+  "planned_seconds": 900,
+  "actual_audio_duration_measured": false
+}

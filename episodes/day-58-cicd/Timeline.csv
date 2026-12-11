@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,CI/CD Pipeline Design,0,30,Hook,Welcome to Day 58 of Java in Fifteen Minutes with Build with Posh. Today: Trace verification gates and artifact identity through delivery.
+2,Learning objectives,30,70,Concept,Trace verification gates and artifact identity through delivery.
+3,Where this fits,70,115,Concept,"A delivery pipeline has ordered stages and explicit failure gates. Tests verify behavior, packaging creates the application artifact, image building packages the runtime, publication records the image in ECR, and deployment selects it for ECS. Verification then checks the running result."
+4,The core model,115,180,Concept,"The same release identity must connect the tested commit and deployed image. Rebuilding unrelated source or deploying a mutable latest tag breaks that chain. The supplied pipeline description makes its order and stop-on-failure policy explicit. A local offline check can validate the policy, but it cannot prove a remote workflow has executed."
+5,Demo setup,180,220,Demonstration,Trace the ordered stages in pipeline.json.
+6,Trace the ordered stages in pipeline.json.,220,265,Demonstration,Insert a simulated failure before publication and stop later stages.
+7,Read the input,265,305,Demonstration,"Explain how commit, workflow run and image digest identify the release."
+8,Trace the operation,305,350,Demonstration,Trace the ordered stages in pipeline.json.
+9,Insert a simulated failure before publication and stop later stages.,350,390,Demonstration,Insert a simulated failure before publication and stop later stages.
+10,Inspect the result,390,435,Demonstration,"Explain how commit, workflow run and image digest identify the release."
+11,Change one value,435,480,Demonstration,Trace the ordered stages in pipeline.json.
+12,Demonstrate the common mistake,480,515,Demonstration,Insert a simulated failure before publication and stop later stages.
+13,Restore the working demo,515,540,Demonstration,Trace verification gates and artifact identity through delivery.
+14,The challenge outcome,540,560,Guided challenge,"Create a failure table showing the last permitted stage for a failing test, image build, push, deployment or health check."
+15,Challenge acceptance criteria,560,600,Guided challenge,"Create a failure table showing the last permitted stage for a failing test, image build, push, deployment or health check."
+16,Hint: locate the change,600,645,Guided challenge,"Create a failure table showing the last permitted stage for a failing test, image build, push, deployment or health check."
+17,Hint: preserve the contract,645,685,Guided challenge,"Create a failure table showing the last permitted stage for a failing test, image build, push, deployment or health check."
+18,Challenge self-check,685,720,Guided challenge,No deployment follows failed tests.; An unsuccessful health/revision check fails the release.; Artifact identity reaches the deployment stage.
+19,Solution implementation,720,760,Solution,No deployment follows failed tests.; An unsuccessful health/revision check fails the release.; Artifact identity reaches the deployment stage.
+20,Solution expected behavior,760,805,Solution,No deployment follows failed tests.; An unsuccessful health/revision check fails the release.; Artifact identity reaches the deployment stage.
+21,Boundary and failure checks,805,840,Solution,No deployment follows failed tests.; An unsuccessful health/revision check fails the release.; Artifact identity reaches the deployment stage.
+22,Recap,840,875,Recap and closing,Trace verification gates and artifact identity through delivery.
+23,Build and Test Java with GitHub Actions,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Build and Test Java with GitHub Actions.

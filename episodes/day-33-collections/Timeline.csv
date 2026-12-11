@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Choosing Java Collections,0,30,Hook,"Welcome to Day 33 of Java in Fifteen Minutes with Build with Posh. Today: Choose List, Set, or Map for an inventory operation."
+2,Learning objectives,30,70,Concept,"Choose List, Set, or Map for an inventory operation."
+3,Where this fits,70,115,Concept,"A List preserves an ordered sequence and can contain duplicates. A Set represents membership without duplicate values. A Map associates each key with a value. Choose the structure from the operation you need, rather than from which collection name you remember first."
+4,The core model,115,180,Concept,"The example uses ArrayList for application order, LinkedHashSet for predictable environment display, and LinkedHashMap for application lookup. Repeatedly adding QA to the set leaves one QA entry. Putting an existing map key replaces its value, so a map alone does not reject a duplicate registration automatically."
+5,Demo setup,180,220,Demonstration,Predict the application list and unique environment set.
+6,Predict the application list and unique environment set.,220,265,Demonstration,Look up booking-api by its map key.
+7,Read the input,265,305,Demonstration,Compare replacing a map entry with testing the boolean returned by Set.add.
+8,Trace the operation,305,350,Demonstration,Predict the application list and unique environment set.
+9,Look up booking-api by its map key.,350,390,Demonstration,Look up booking-api by its map key.
+10,Inspect the result,390,435,Demonstration,Compare replacing a map entry with testing the boolean returned by Set.add.
+11,Change one value,435,480,Demonstration,Predict the application list and unique environment set.
+12,Demonstrate the common mistake,480,515,Demonstration,Look up booking-api by its map key.
+13,Restore the working demo,515,540,Demonstration,"Choose List, Set, or Map for an inventory operation."
+14,The challenge outcome,540,560,Guided challenge,Use a Set of application names to accept the first booking-api registration and report the second as a duplicate.
+15,Challenge acceptance criteria,560,600,Guided challenge,Use a Set of application names to accept the first booking-api registration and report the second as a duplicate.
+16,Hint: locate the change,600,645,Guided challenge,Use a Set of application names to accept the first booking-api registration and report the second as a duplicate.
+17,Hint: preserve the contract,645,685,Guided challenge,Use a Set of application names to accept the first booking-api registration and report the second as a duplicate.
+18,Challenge self-check,685,720,Guided challenge,First registration returns true.; Duplicate registration returns false.; No second booking-api membership entry appears.
+19,Solution implementation,720,760,Solution,First registration returns true.; Duplicate registration returns false.; No second booking-api membership entry appears.
+20,Solution expected behavior,760,805,Solution,First registration returns true.; Duplicate registration returns false.; No second booking-api membership entry appears.
+21,Boundary and failure checks,805,840,Solution,First registration returns true.; Duplicate registration returns false.; No second booking-api membership entry appears.
+22,Recap,840,875,Recap and closing,"Choose List, Set, or Map for an inventory operation."
+23,Lambdas and Functional Interfaces,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Lambdas and Functional Interfaces.

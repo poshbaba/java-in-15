@@ -1,0 +1,15 @@
+{
+  "base_commit": "43c44a82254bf094845a722b5c4a381cd214b793",
+  "existing_files_modified": [
+    "README.md",
+    "docs/curriculum.md",
+    "production/README.md"
+  ],
+  "existing_files_preserved": 209,
+  "days_1_30_episode_and_project_files_preserved": true,
+  "episode_directories": 60,
+  "java_projects_previously_verified_and_import_hash_matched": 40,
+  "local_markdown_links_checked": 1426,
+  "broken_links": 0,
+  "live_workflows_activated": false
+}

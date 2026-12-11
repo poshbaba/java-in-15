@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Java Records,0,30,Hook,Welcome to Day 36 of Java in Fifteen Minutes with Build with Posh. Today: Define and use immutable data carriers.
+2,Learning objectives,30,70,Concept,Define and use immutable data carriers.
+3,Where this fits,70,115,Concept,"A record declares a compact data carrier with named components. Java supplies accessors named after those components, value-based equals/hashCode, and a canonical constructor. Access name with name(), not getName(). Component fields cannot be reassigned after construction."
+4,The core model,115,180,Concept,"ApplicationSummary carries name, environment and replica information. Two records with equal component values compare equal. The solution adds DeploymentResult for an operation outcome. Records are shallowly immutable: a mutable object stored as a component can still change internally. The supplied components are Strings and primitive values."
+5,Demo setup,180,220,Demonstration,Compare the record declaration with the earlier model boilerplate.
+6,Compare the record declaration with the earlier model boilerplate.,220,265,Demonstration,Read component accessors and compare two equal summaries.
+7,Read the input,265,305,Demonstration,Create and print a deployment result from existing summary values.
+8,Trace the operation,305,350,Demonstration,Compare the record declaration with the earlier model boilerplate.
+9,Read component accessors and compare two equal summaries.,350,390,Demonstration,Read component accessors and compare two equal summaries.
+10,Inspect the result,390,435,Demonstration,Create and print a deployment result from existing summary values.
+11,Change one value,435,480,Demonstration,Compare the record declaration with the earlier model boilerplate.
+12,Demonstrate the common mistake,480,515,Demonstration,Read component accessors and compare two equal summaries.
+13,Restore the working demo,515,540,Demonstration,Define and use immutable data carriers.
+14,The challenge outcome,540,560,Guided challenge,"Create DeploymentResult(application, environment, status), construct a SUCCESS result, and display its application and status."
+15,Challenge acceptance criteria,560,600,Guided challenge,"Create DeploymentResult(application, environment, status), construct a SUCCESS result, and display its application and status."
+16,Hint: locate the change,600,645,Guided challenge,"Create DeploymentResult(application, environment, status), construct a SUCCESS result, and display its application and status."
+17,Hint: preserve the contract,645,685,Guided challenge,"Create DeploymentResult(application, environment, status), construct a SUCCESS result, and display its application and status."
+18,Challenge self-check,685,720,Guided challenge,Use a record declaration with the three named components.; Output includes booking-api: SUCCESS.; Record equality is checked using equal component values.
+19,Solution implementation,720,760,Solution,Use a record declaration with the three named components.; Output includes booking-api: SUCCESS.; Record equality is checked using equal component values.
+20,Solution expected behavior,760,805,Solution,Use a record declaration with the three named components.; Output includes booking-api: SUCCESS.; Record equality is checked using equal component values.
+21,Boundary and failure checks,805,840,Solution,Use a record declaration with the three named components.; Output includes booking-api: SUCCESS.; Record equality is checked using equal component values.
+22,Recap,840,875,Recap and closing,Define and use immutable data carriers.
+23,Logging with SLF4J,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Logging with SLF4J.

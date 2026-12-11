@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Docker Compose and PostgreSQL,0,30,Hook,Welcome to Day 54 of Java in Fifteen Minutes with Build with Posh. Today: Run the API and a persistent database together.
+2,Learning objectives,30,70,Concept,Run the API and a persistent database together.
+3,Where this fits,70,115,Concept,"Compose names a group of services and their configuration. The API reaches PostgreSQL by the database service name on the Compose network, not by localhost. A health-based dependency waits for database readiness; application health verifies that a database query can succeed."
+4,The core model,115,180,Concept,PostgreSQL data lives in a named volume rather than the API container filesystem. Bringing containers down and recreating them preserves the volume unless it is explicitly removed. The lesson binds the API to the local workstation only. Environment variables provide the disposable lab password without committing it.
+5,Demo setup,180,220,Demonstration,Read both service definitions and their network names.
+6,Read both service definitions and their network names.,220,265,Demonstration,Start the stack and register an application.
+7,Read the input,265,305,Demonstration,"Run down without -v, recreate the stack, and retrieve the record."
+8,Trace the operation,305,350,Demonstration,Read both service definitions and their network names.
+9,Start the stack and register an application.,350,390,Demonstration,Start the stack and register an application.
+10,Inspect the result,390,435,Demonstration,"Run down without -v, recreate the stack, and retrieve the record."
+11,Change one value,435,480,Demonstration,Read both service definitions and their network names.
+12,Demonstrate the common mistake,480,515,Demonstration,Start the stack and register an application.
+13,Restore the working demo,515,540,Demonstration,Run the API and a persistent database together.
+14,The challenge outcome,540,560,Guided challenge,Prove application data remains after containers are recreated with the same Compose project and volume.
+15,Challenge acceptance criteria,560,600,Guided challenge,Prove application data remains after containers are recreated with the same Compose project and volume.
+16,Hint: locate the change,600,645,Guided challenge,Prove application data remains after containers are recreated with the same Compose project and volume.
+17,Hint: preserve the contract,645,685,Guided challenge,Prove application data remains after containers are recreated with the same Compose project and volume.
+18,Challenge self-check,685,720,Guided challenge,Both services become healthy.; A saved record remains after down/up.; The persistence test never uses down -v.
+19,Solution implementation,720,760,Solution,Both services become healthy.; A saved record remains after down/up.; The persistence test never uses down -v.
+20,Solution expected behavior,760,805,Solution,Both services become healthy.; A saved record remains after down/up.; The persistence test never uses down -v.
+21,Boundary and failure checks,805,840,Solution,Both services become healthy.; A saved record remains after down/up.; The persistence test never uses down -v.
+22,Recap,840,875,Recap and closing,Run the API and a persistent database together.
+23,AWS Deployment Architecture,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: AWS Deployment Architecture.

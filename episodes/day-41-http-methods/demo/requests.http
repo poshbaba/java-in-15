@@ -1,0 +1,13 @@
+GET http://localhost:8080/health
+
+###
+GET http://localhost:8080/examples/application
+
+###
+POST http://localhost:8080/examples/application
+
+###
+PUT http://localhost:8080/examples/application
+
+###
+DELETE http://localhost:8080/examples/application

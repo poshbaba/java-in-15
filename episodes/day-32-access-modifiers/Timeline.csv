@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Access Across Packages,0,30,Hook,Welcome to Day 32 of Java in Fifteen Minutes with Build with Posh. Today: Apply public and package access across a package boundary.
+2,Learning objectives,30,70,Concept,Apply public and package access across a package boundary.
+3,Where this fits,70,115,Concept,Access is evaluated at the declaration and the caller. A public type can cross a package boundary; a member without an access modifier has package access. A private helper belongs to its declaring class. Imports never override these rules.
+4,The core model,115,180,Concept,The demo exposes DeploymentService.deploy while keeping formatting inside that service package. The solution tightens the formatting helper to private because no other class needs it. Main still calls deploy successfully. The public behavior is stable even though implementation access becomes narrower.
+5,Demo setup,180,220,Demonstration,Locate Main and DeploymentService in different source packages.
+6,Locate Main and DeploymentService in different source packages.,220,265,Demonstration,Call the public deploy operation and verify its output.
+7,Read the input,265,305,Demonstration,"Attempt a separate direct helper call, read the access error, then remove that deliberate invalid call."
+8,Trace the operation,305,350,Demonstration,Locate Main and DeploymentService in different source packages.
+9,Call the public deploy operation and verify its output.,350,390,Demonstration,Call the public deploy operation and verify its output.
+10,Inspect the result,390,435,Demonstration,"Attempt a separate direct helper call, read the access error, then remove that deliberate invalid call."
+11,Change one value,435,480,Demonstration,Locate Main and DeploymentService in different source packages.
+12,Demonstrate the common mistake,480,515,Demonstration,Call the public deploy operation and verify its output.
+13,Restore the working demo,515,540,Demonstration,Apply public and package access across a package boundary.
+14,The challenge outcome,540,560,Guided challenge,"Make format private. Keep Main calling only deploy, and verify that a caller in another package cannot invoke format directly."
+15,Challenge acceptance criteria,560,600,Guided challenge,"Make format private. Keep Main calling only deploy, and verify that a caller in another package cannot invoke format directly."
+16,Hint: locate the change,600,645,Guided challenge,"Make format private. Keep Main calling only deploy, and verify that a caller in another package cannot invoke format directly."
+17,Hint: preserve the contract,645,685,Guided challenge,"Make format private. Keep Main calling only deploy, and verify that a caller in another package cannot invoke format directly."
+18,Challenge self-check,685,720,Guided challenge,The helper is private.; The public deploy method still compiles and prints Deploying booking-api.; The separate negative-access check fails compilation.
+19,Solution implementation,720,760,Solution,The helper is private.; The public deploy method still compiles and prints Deploying booking-api.; The separate negative-access check fails compilation.
+20,Solution expected behavior,760,805,Solution,The helper is private.; The public deploy method still compiles and prints Deploying booking-api.; The separate negative-access check fails compilation.
+21,Boundary and failure checks,805,840,Solution,The helper is private.; The public deploy method still compiles and prints Deploying booking-api.; The separate negative-access check fails compilation.
+22,Recap,840,875,Recap and closing,Apply public and package access across a package boundary.
+23,Choosing Java Collections,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Choosing Java Collections.

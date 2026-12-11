@@ -1,0 +1,282 @@
+[
+  {
+    "project": "day-31-packages/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 4.84,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-31-packages/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 4.84,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-32-access-modifiers/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 2.37,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-32-access-modifiers/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 2.32,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-33-collections/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 2.48,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-33-collections/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 2.47,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-34-lambdas/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 2.38,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-34-lambdas/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 2.34,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-35-streams/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 2.73,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-35-streams/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 2.75,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-36-records/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 2.93,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-36-records/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 2.93,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-37-logging/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 1.51,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-37-logging/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 1.23,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-38-spring-boot/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 7.93,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-38-spring-boot/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 8.1,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-39-rest-endpoint/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 4.78,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-39-rest-endpoint/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 4.77,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-40-json-responses/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 4.95,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-40-json-responses/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 5.02,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-41-http-methods/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 4.75,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-41-http-methods/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 4.75,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-42-request-parameters/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 4.9,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-42-request-parameters/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 4.8,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-43-request-body/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 4.52,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-43-request-body/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 4.54,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-44-validation/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 4.48,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-44-validation/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 4.48,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-45-services/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 4.99,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-45-services/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 5.03,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-46-dependency-injection/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 5.82,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-46-dependency-injection/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 5.63,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-47-api-errors/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 6.08,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-47-api-errors/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 5.99,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-48-sql/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 11.69,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-48-sql/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 3.05,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-49-jpa/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 8.67,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-49-jpa/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 7.55,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-50-deployment-manager-api/demo",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 5.15,
+    "evidence": "JUnit-Summary.json"
+  },
+  {
+    "project": "day-50-deployment-manager-api/solution",
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 4.76,
+    "evidence": "JUnit-Summary.json"
+  }
+]

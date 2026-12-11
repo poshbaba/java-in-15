@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Dockerize Spring Boot,0,30,Hook,Welcome to Day 52 of Java in Fifteen Minutes with Build with Posh. Today: Build a runnable Java application image.
+2,Learning objectives,30,70,Concept,Build a runnable Java application image.
+3,Where this fits,70,115,Concept,"A Dockerfile describes the runtime image. The supplied file uses a Java 21 runtime, copies the packaged JAR and health probe, selects a non-root user, and starts Java with an exec-form entry point. Build context and COPY paths must agree with the checkpoint project layout."
+4,The core model,115,180,Concept,"The build script runs Maven verification first, compiles the probe, then builds for Linux x86-64 to match the ECS lab. The local image tag is a convenient name; later delivery resolves an immutable registry digest. The runtime image tag is a teaching baseline and should be refreshed and resolved before an actual release."
+5,Demo setup,180,220,Demonstration,Package the tested checkpoint and locate the JAR.
+6,Package the tested checkpoint and locate the JAR.,220,265,Demonstration,Build the image using the project directory as context.
+7,Read the input,265,305,Demonstration,Run it against the prepared PostgreSQL fixture and inspect health.
+8,Trace the operation,305,350,Demonstration,Package the tested checkpoint and locate the JAR.
+9,Build the image using the project directory as context.,350,390,Demonstration,Build the image using the project directory as context.
+10,Inspect the result,390,435,Demonstration,Run it against the prepared PostgreSQL fixture and inspect health.
+11,Change one value,435,480,Demonstration,Package the tested checkpoint and locate the JAR.
+12,Demonstrate the common mistake,480,515,Demonstration,Build the image using the project directory as context.
+13,Restore the working demo,515,540,Demonstration,Build a runnable Java application image.
+14,The challenge outcome,540,560,Guided challenge,Build the checkpoint image and verify the health route using the supplied runtime configuration.
+15,Challenge acceptance criteria,560,600,Guided challenge,Build the checkpoint image and verify the health route using the supplied runtime configuration.
+16,Hint: locate the change,600,645,Guided challenge,Build the checkpoint image and verify the health route using the supplied runtime configuration.
+17,Hint: preserve the contract,645,685,Guided challenge,Build the checkpoint image and verify the health route using the supplied runtime configuration.
+18,Challenge self-check,685,720,Guided challenge,Tests succeed before docker build.; The image contains the JAR and compiled probe.; The non-root Java process starts and health returns UP.
+19,Solution implementation,720,760,Solution,Tests succeed before docker build.; The image contains the JAR and compiled probe.; The non-root Java process starts and health returns UP.
+20,Solution expected behavior,760,805,Solution,Tests succeed before docker build.; The image contains the JAR and compiled probe.; The non-root Java process starts and health returns UP.
+21,Boundary and failure checks,805,840,Solution,Tests succeed before docker build.; The image contains the JAR and compiled probe.; The non-root Java process starts and health returns UP.
+22,Recap,840,875,Recap and closing,Build a runnable Java application image.
+23,Running and Debugging Containers,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Running and Debugging Containers.

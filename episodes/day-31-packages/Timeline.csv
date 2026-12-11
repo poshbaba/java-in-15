@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Java Packages,0,30,Hook,Welcome to Day 31 of Java in Fifteen Minutes with Build with Posh. Today: Organize classes into packages and use imports.
+2,Learning objectives,30,70,Concept,Organize classes into packages and use imports.
+3,Where this fits,70,115,Concept,"A package gives related Java types a namespace. Its declaration is the first source statement, and its path mirrors the directory below src/main/java. An import lets another file use a public type's short name. It does not copy the class or make an inaccessible member public."
+4,The core model,115,180,Concept,The demo keeps Main as the entry point and moves Application and SummaryService into named packages. Main constructs the model and calls the public summary operation. The console result stays the same after organization changes. This lesson reorganizes familiar behavior; it does not introduce a framework.
+5,Demo setup,180,220,Demonstration,Trace Main → Application → SummaryService and predict booking-api -> QA.
+6,Trace Main → Application → SummaryService and predict booking-api -> QA.,220,265,Demonstration,Match each package declaration to its source directory.
+7,Read the input,265,305,Demonstration,Compile the Maven project and run Main; compare the output before and after the move.
+8,Trace the operation,305,350,Demonstration,Trace Main → Application → SummaryService and predict booking-api -> QA.
+9,Match each package declaration to its source directory.,350,390,Demonstration,Match each package declaration to its source directory.
+10,Inspect the result,390,435,Demonstration,Compile the Maven project and run Main; compare the output before and after the move.
+11,Change one value,435,480,Demonstration,Trace Main → Application → SummaryService and predict booking-api -> QA.
+12,Demonstrate the common mistake,480,515,Demonstration,Match each package declaration to its source directory.
+13,Restore the working demo,515,540,Demonstration,Organize classes into packages and use imports.
+14,The challenge outcome,540,560,Guided challenge,Move the environment enum into com.buildwithposh.environment. Import it in Main and use Environment.QA.name() when creating the application.
+15,Challenge acceptance criteria,560,600,Guided challenge,Move the environment enum into com.buildwithposh.environment. Import it in Main and use Environment.QA.name() when creating the application.
+16,Hint: locate the change,600,645,Guided challenge,Move the environment enum into com.buildwithposh.environment. Import it in Main and use Environment.QA.name() when creating the application.
+17,Hint: preserve the contract,645,685,Guided challenge,Move the environment enum into com.buildwithposh.environment. Import it in Main and use Environment.QA.name() when creating the application.
+18,Challenge self-check,685,720,Guided challenge,Environment.java has the matching package declaration.; Main imports the enum rather than duplicating it.; Console output remains booking-api -> QA.
+19,Solution implementation,720,760,Solution,Environment.java has the matching package declaration.; Main imports the enum rather than duplicating it.; Console output remains booking-api -> QA.
+20,Solution expected behavior,760,805,Solution,Environment.java has the matching package declaration.; Main imports the enum rather than duplicating it.; Console output remains booking-api -> QA.
+21,Boundary and failure checks,805,840,Solution,Environment.java has the matching package declaration.; Main imports the enum rather than duplicating it.; Console output remains booking-api -> QA.
+22,Recap,840,875,Recap and closing,Organize classes into packages and use imports.
+23,Access Across Packages,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Access Across Packages.

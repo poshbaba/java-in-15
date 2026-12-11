@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Run Java on Amazon ECS,0,30,Hook,Welcome to Day 57 of Java in Fifteen Minutes with Build with Posh. Today: Deploy and verify the image in ECS Fargate.
+2,Learning objectives,30,70,Concept,Deploy and verify the image in ECS Fargate.
+3,Where this fits,70,115,Concept,"An ECS task definition describes the container, resources, roles, secrets and health command. A service maintains a desired task count using that definition. Publishing an ECR image alone does not tell the service to run it."
+4,The core model,115,180,Concept,"The deployment script reads the current definition, replaces the api image with the selected digest, registers a new revision and updates the service. After the stability wait it checks the exact revision and HEALTHY status. This matters because a circuit-breaker rollback can leave a stable service running the old revision. A stability wait alone is insufficient proof of a successful release."
+5,Demo setup,180,220,Demonstration,Inspect the existing task definition and image digest.
+6,Inspect the existing task definition and image digest.,220,265,Demonstration,Deploy a new revision to the prepared lab service.
+7,Read the input,265,305,Demonstration,"Verify selected revision and container health, then call the API from the trusted workstation."
+8,Trace the operation,305,350,Demonstration,Inspect the existing task definition and image digest.
+9,Deploy a new revision to the prepared lab service.,350,390,Demonstration,Deploy a new revision to the prepared lab service.
+10,Inspect the result,390,435,Demonstration,"Verify selected revision and container health, then call the API from the trusted workstation."
+11,Change one value,435,480,Demonstration,Inspect the existing task definition and image digest.
+12,Demonstrate the common mistake,480,515,Demonstration,Deploy a new revision to the prepared lab service.
+13,Restore the working demo,515,540,Demonstration,Deploy and verify the image in ECS Fargate.
+14,The challenge outcome,540,560,Guided challenge,Deploy a second application image and demonstrate that the exact new revision is healthy. Save the previous revision for rollback.
+15,Challenge acceptance criteria,560,600,Guided challenge,Deploy a second application image and demonstrate that the exact new revision is healthy. Save the previous revision for rollback.
+16,Hint: locate the change,600,645,Guided challenge,Deploy a second application image and demonstrate that the exact new revision is healthy. Save the previous revision for rollback.
+17,Hint: preserve the contract,645,685,Guided challenge,Deploy a second application image and demonstrate that the exact new revision is healthy. Save the previous revision for rollback.
+18,Challenge self-check,685,720,Guided challenge,Desired task count is one.; The selected definition is the intended new revision.; Container health is HEALTHY.; The trusted workstation can verify the API.
+19,Solution implementation,720,760,Solution,Desired task count is one.; The selected definition is the intended new revision.; Container health is HEALTHY.; The trusted workstation can verify the API.
+20,Solution expected behavior,760,805,Solution,Desired task count is one.; The selected definition is the intended new revision.; Container health is HEALTHY.; The trusted workstation can verify the API.
+21,Boundary and failure checks,805,840,Solution,Desired task count is one.; The selected definition is the intended new revision.; Container health is HEALTHY.; The trusted workstation can verify the API.
+22,Recap,840,875,Recap and closing,Deploy and verify the image in ECS Fargate.
+23,CI/CD Pipeline Design,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: CI/CD Pipeline Design.

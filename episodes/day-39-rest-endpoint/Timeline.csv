@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Your First REST Endpoint,0,30,Hook,Welcome to Day 39 of Java in Fifteen Minutes with Build with Posh. Today: Map a GET request to a controller method.
+2,Learning objectives,30,70,Concept,Map a GET request to a controller method.
+3,Where this fits,70,115,Concept,"A controller maps an incoming request to a Java method. RestController writes the method result into the response body. GetMapping(""/health"") selects the GET method and the /health path. The returned String UP is the teaching response."
+4,The core model,115,180,Concept,The HTTP status and body are separate observations. A successful request returns 200 and UP. A different path does not automatically select this method. This endpoint is a simple lesson health response; it is not Spring Boot Actuator or proof that every downstream dependency is healthy.
+5,Demo setup,180,220,Demonstration,Read the annotations and map GET /health to health().
+6,Read the annotations and map GET /health to health().,220,265,Demonstration,Call the running server with curl and inspect status and body.
+7,Read the input,265,305,Demonstration,"Request a missing route, then add /welcome in the solution."
+8,Trace the operation,305,350,Demonstration,Read the annotations and map GET /health to health().
+9,Call the running server with curl and inspect status and body.,350,390,Demonstration,Call the running server with curl and inspect status and body.
+10,Inspect the result,390,435,Demonstration,"Request a missing route, then add /welcome in the solution."
+11,Change one value,435,480,Demonstration,Read the annotations and map GET /health to health().
+12,Demonstrate the common mistake,480,515,Demonstration,Call the running server with curl and inspect status and body.
+13,Restore the working demo,515,540,Demonstration,Map a GET request to a controller method.
+14,The challenge outcome,540,560,Guided challenge,Add GET /welcome returning Welcome to Java in 15 Minutes with Build with Posh.
+15,Challenge acceptance criteria,560,600,Guided challenge,Add GET /welcome returning Welcome to Java in 15 Minutes with Build with Posh.
+16,Hint: locate the change,600,645,Guided challenge,Add GET /welcome returning Welcome to Java in 15 Minutes with Build with Posh.
+17,Hint: preserve the contract,645,685,Guided challenge,Add GET /welcome returning Welcome to Java in 15 Minutes with Build with Posh.
+18,Challenge self-check,685,720,Guided challenge,GET /health remains 200 with UP.; GET /welcome is 200 with the exact welcome message.; No database or deployment operation is invoked.
+19,Solution implementation,720,760,Solution,GET /health remains 200 with UP.; GET /welcome is 200 with the exact welcome message.; No database or deployment operation is invoked.
+20,Solution expected behavior,760,805,Solution,GET /health remains 200 with UP.; GET /welcome is 200 with the exact welcome message.; No database or deployment operation is invoked.
+21,Boundary and failure checks,805,840,Solution,GET /health remains 200 with UP.; GET /welcome is 200 with the exact welcome message.; No database or deployment operation is invoked.
+22,Recap,840,875,Recap and closing,Map a GET request to a controller method.
+23,Returning JSON from Spring Boot,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Returning JSON from Spring Boot.

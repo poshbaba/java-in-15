@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Constructor Dependency Injection,0,30,Hook,Welcome to Day 46 of Java in Fifteen Minutes with Build with Posh. Today: Receive Spring-managed services through constructors.
+2,Learning objectives,30,70,Concept,Receive Spring-managed services through constructors.
+3,Where this fits,70,115,Concept,Constructor injection makes required dependencies explicit. Spring creates a service bean and supplies it when constructing the controller. The controller stores the dependency in a final field and uses it for incoming requests.
+4,The core model,115,180,Concept,The demo applies this to ApplicationService. The solution adds DeploymentService and a deployment-status controller as a second example. There is no manual new DeploymentService inside the controller. This is separate from a deployment operation: the status message only confirms that the injected service can be called.
+5,Demo setup,180,220,Demonstration,Locate Service on the application service and its controller constructor.
+6,Locate Service on the application service and its controller constructor.,220,265,Demonstration,Trace how the controller obtains its required dependency.
+7,Read the input,265,305,Demonstration,Add the second service/controller pair and call /deployment-status.
+8,Trace the operation,305,350,Demonstration,Locate Service on the application service and its controller constructor.
+9,Trace how the controller obtains its required dependency.,350,390,Demonstration,Trace how the controller obtains its required dependency.
+10,Inspect the result,390,435,Demonstration,Add the second service/controller pair and call /deployment-status.
+11,Change one value,435,480,Demonstration,Locate Service on the application service and its controller constructor.
+12,Demonstrate the common mistake,480,515,Demonstration,Trace how the controller obtains its required dependency.
+13,Restore the working demo,515,540,Demonstration,Receive Spring-managed services through constructors.
+14,The challenge outcome,540,560,Guided challenge,Create a Spring-managed DeploymentService and inject it into DeploymentController through the constructor.
+15,Challenge acceptance criteria,560,600,Guided challenge,Create a Spring-managed DeploymentService and inject it into DeploymentController through the constructor.
+16,Hint: locate the change,600,645,Guided challenge,Create a Spring-managed DeploymentService and inject it into DeploymentController through the constructor.
+17,Hint: preserve the contract,645,685,Guided challenge,Create a Spring-managed DeploymentService and inject it into DeploymentController through the constructor.
+18,Challenge self-check,685,720,Guided challenge,Application routes still work.; GET /deployment-status returns Simulation ready.; The controller receives its service rather than constructing it.
+19,Solution implementation,720,760,Solution,Application routes still work.; GET /deployment-status returns Simulation ready.; The controller receives its service rather than constructing it.
+20,Solution expected behavior,760,805,Solution,Application routes still work.; GET /deployment-status returns Simulation ready.; The controller receives its service rather than constructing it.
+21,Boundary and failure checks,805,840,Solution,Application routes still work.; GET /deployment-status returns Simulation ready.; The controller receives its service rather than constructing it.
+22,Recap,840,875,Recap and closing,Receive Spring-managed services through constructors.
+23,Consistent API Error Responses,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Consistent API Error Responses.

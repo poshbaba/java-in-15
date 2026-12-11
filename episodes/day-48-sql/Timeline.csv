@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,SQL with PostgreSQL,0,30,Hook,Welcome to Day 48 of Java in Fifteen Minutes with Build with Posh. Today: Create and query relational application data.
+2,Learning objectives,30,70,Concept,Create and query relational application data.
+3,Where this fits,70,115,Concept,"PostgreSQL stores structured rows in tables. A primary key identifies a row, NOT NULL requires a value, and CHECK constraints reject invalid counts. SQL statements explicitly create, insert, update, select and delete data."
+4,The core model,115,180,Concept,"The script uses a disposable table named course_sql_applications. It inserts booking and payment, updates payment's healthy count, and selects a deterministic order. The solution adds an environment predicate. The Java launcher executes the SQL through JDBC; the lesson explains the SQL rather than treating JDBC setup as a new framework topic."
+5,Demo setup,180,220,Demonstration,Inspect the table constraints before inserting rows.
+6,Inspect the table constraints before inserting rows.,220,265,Demonstration,Run the demo and observe the updated payment count.
+7,Read the input,265,305,Demonstration,Add WHERE environment=QA and verify the narrower result.
+8,Trace the operation,305,350,Demonstration,Inspect the table constraints before inserting rows.
+9,Run the demo and observe the updated payment count.,350,390,Demonstration,Run the demo and observe the updated payment count.
+10,Inspect the result,390,435,Demonstration,Add WHERE environment=QA and verify the narrower result.
+11,Change one value,435,480,Demonstration,Inspect the table constraints before inserting rows.
+12,Demonstrate the common mistake,480,515,Demonstration,Run the demo and observe the updated payment count.
+13,Restore the working demo,515,540,Demonstration,Create and query relational application data.
+14,The challenge outcome,540,560,Guided challenge,Select only QA applications after the same setup and update statements.
+15,Challenge acceptance criteria,560,600,Guided challenge,Select only QA applications after the same setup and update statements.
+16,Hint: locate the change,600,645,Guided challenge,Select only QA applications after the same setup and update statements.
+17,Hint: preserve the contract,645,685,Guided challenge,Select only QA applications after the same setup and update statements.
+18,Challenge self-check,685,720,Guided challenge,Only booking-api | QA | 20 | 19 is printed.; Duplicate primary keys are rejected.; Zero totals and healthy counts above total are rejected.
+19,Solution implementation,720,760,Solution,Only booking-api | QA | 20 | 19 is printed.; Duplicate primary keys are rejected.; Zero totals and healthy counts above total are rejected.
+20,Solution expected behavior,760,805,Solution,Only booking-api | QA | 20 | 19 is printed.; Duplicate primary keys are rejected.; Zero totals and healthy counts above total are rejected.
+21,Boundary and failure checks,805,840,Solution,Only booking-api | QA | 20 | 19 is printed.; Duplicate primary keys are rejected.; Zero totals and healthy counts above total are rejected.
+22,Recap,840,875,Recap and closing,Create and query relational application data.
+23,Persisting Data with Spring Data JPA,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Persisting Data with Spring Data JPA.

@@ -1,0 +1,12 @@
+{
+  "stages": [
+    "test",
+    "package",
+    "build-image",
+    "push-ecr",
+    "deploy-ecs",
+    "verify-revision-and-health"
+  ],
+  "failurePolicy": "Stop at the first failed stage; never deploy an unverified image",
+  "artifactIdentity": "Git commit + workflow run + ECR digest"
+}

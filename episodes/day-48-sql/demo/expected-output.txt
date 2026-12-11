@@ -1,0 +1,2 @@
+booking-api | QA | 20 | 19
+payment-api | DEV | 20 | 18

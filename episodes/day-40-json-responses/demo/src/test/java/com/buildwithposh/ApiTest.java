@@ -1,0 +1,53 @@
+package com.buildwithposh;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+import java.net.*;
+import java.net.http.*;
+import java.time.Duration;
+import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.boot.test.web.server.LocalServerPort;
+import org.springframework.context.ConfigurableApplicationContext;
+
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
+class ApiTest {
+  @LocalServerPort int port;
+  @Autowired ConfigurableApplicationContext context;
+  static final String GOOD =
+      """
+      {"name":"booking-api","environment":"QA","totalReplicas":20,"healthyReplicas":19}
+      """
+          .trim();
+
+  HttpResponse<String> call(String method, String path, String body) throws Exception {
+    try (HttpClient client =
+        HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(5)).build()) {
+      var request =
+          HttpRequest.newBuilder(URI.create("http://127.0.0.1:" + port + path))
+              .timeout(Duration.ofSeconds(10))
+              .header("Content-Type", "application/json")
+              .method(
+                  method,
+                  body == null
+                      ? HttpRequest.BodyPublishers.noBody()
+                      : HttpRequest.BodyPublishers.ofString(body))
+              .build();
+      return client.send(request, HttpResponse.BodyHandlers.ofString());
+    }
+  }
+
+  static long id(String json) {
+    var m = java.util.regex.Pattern.compile("\"id\":([0-9]+)").matcher(json);
+    assertTrue(m.find(), json);
+    return Long.parseLong(m.group(1));
+  }
+
+  @Test
+  void lessonBehavior() throws Exception {
+    assertEquals(200, call("GET", "/health", null).statusCode());
+    assertEquals("UP", call("GET", "/health", null).body());
+    assertTrue(call("GET", "/application", null).body().contains("booking-api"));
+  }
+}

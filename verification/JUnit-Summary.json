@@ -1,0 +1,522 @@
+[
+  {
+    "project": "day-31-packages/demo",
+    "suites": [
+      {
+        "name": "ProgramTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.033"
+      }
+    ]
+  },
+  {
+    "project": "day-31-packages/solution",
+    "suites": [
+      {
+        "name": "ProgramTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.033"
+      }
+    ]
+  },
+  {
+    "project": "day-32-access-modifiers/demo",
+    "suites": [
+      {
+        "name": "ProgramTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.028"
+      }
+    ]
+  },
+  {
+    "project": "day-32-access-modifiers/solution",
+    "suites": [
+      {
+        "name": "ProgramTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.028"
+      }
+    ]
+  },
+  {
+    "project": "day-33-collections/demo",
+    "suites": [
+      {
+        "name": "ProgramTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.029"
+      }
+    ]
+  },
+  {
+    "project": "day-33-collections/solution",
+    "suites": [
+      {
+        "name": "ProgramTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.037"
+      }
+    ]
+  },
+  {
+    "project": "day-34-lambdas/demo",
+    "suites": [
+      {
+        "name": "ProgramTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.032"
+      }
+    ]
+  },
+  {
+    "project": "day-34-lambdas/solution",
+    "suites": [
+      {
+        "name": "ProgramTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.032"
+      }
+    ]
+  },
+  {
+    "project": "day-35-streams/demo",
+    "suites": [
+      {
+        "name": "ProgramTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.036"
+      }
+    ]
+  },
+  {
+    "project": "day-35-streams/solution",
+    "suites": [
+      {
+        "name": "ProgramTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.036"
+      }
+    ]
+  },
+  {
+    "project": "day-36-records/demo",
+    "suites": [
+      {
+        "name": "ProgramTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.042"
+      }
+    ]
+  },
+  {
+    "project": "day-36-records/solution",
+    "suites": [
+      {
+        "name": "ProgramTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.052"
+      }
+    ]
+  },
+  {
+    "project": "day-37-logging/demo",
+    "suites": [
+      {
+        "name": "ProgramTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.019"
+      }
+    ]
+  },
+  {
+    "project": "day-37-logging/solution",
+    "suites": [
+      {
+        "name": "ProgramTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.02"
+      }
+    ]
+  },
+  {
+    "project": "day-38-spring-boot/demo",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.64"
+      }
+    ]
+  },
+  {
+    "project": "day-38-spring-boot/solution",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.646"
+      }
+    ]
+  },
+  {
+    "project": "day-39-rest-endpoint/demo",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.576"
+      }
+    ]
+  },
+  {
+    "project": "day-39-rest-endpoint/solution",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.589"
+      }
+    ]
+  },
+  {
+    "project": "day-40-json-responses/demo",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.586"
+      }
+    ]
+  },
+  {
+    "project": "day-40-json-responses/solution",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.625"
+      }
+    ]
+  },
+  {
+    "project": "day-41-http-methods/demo",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.689"
+      }
+    ]
+  },
+  {
+    "project": "day-41-http-methods/solution",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.706"
+      }
+    ]
+  },
+  {
+    "project": "day-42-request-parameters/demo",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.647"
+      }
+    ]
+  },
+  {
+    "project": "day-42-request-parameters/solution",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.68"
+      }
+    ]
+  },
+  {
+    "project": "day-43-request-body/demo",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.608"
+      }
+    ]
+  },
+  {
+    "project": "day-43-request-body/solution",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.613"
+      }
+    ]
+  },
+  {
+    "project": "day-44-validation/demo",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.593"
+      }
+    ]
+  },
+  {
+    "project": "day-44-validation/solution",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.653"
+      }
+    ]
+  },
+  {
+    "project": "day-45-services/demo",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.709"
+      }
+    ]
+  },
+  {
+    "project": "day-45-services/solution",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.742"
+      }
+    ]
+  },
+  {
+    "project": "day-46-dependency-injection/demo",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.906"
+      }
+    ]
+  },
+  {
+    "project": "day-46-dependency-injection/solution",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.885"
+      }
+    ]
+  },
+  {
+    "project": "day-47-api-errors/demo",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "2.007"
+      }
+    ]
+  },
+  {
+    "project": "day-47-api-errors/solution",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.981"
+      }
+    ]
+  },
+  {
+    "project": "day-48-sql/demo",
+    "suites": [
+      {
+        "name": "SqlTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "6.215"
+      }
+    ]
+  },
+  {
+    "project": "day-48-sql/solution",
+    "suites": [
+      {
+        "name": "SqlTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.987"
+      }
+    ]
+  },
+  {
+    "project": "day-49-jpa/demo",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "5.136"
+      }
+    ]
+  },
+  {
+    "project": "day-49-jpa/solution",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "4.037"
+      }
+    ]
+  },
+  {
+    "project": "day-50-deployment-manager-api/demo",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "3.034"
+      }
+    ]
+  },
+  {
+    "project": "day-50-deployment-manager-api/solution",
+    "suites": [
+      {
+        "name": "com.buildwithposh.ApiTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "2.821"
+      }
+    ]
+  }
+]

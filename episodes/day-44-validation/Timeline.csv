@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Request DTOs and Validation,0,30,Hook,Welcome to Day 44 of Java in Fifteen Minutes with Build with Posh. Today: Validate transport input separately from stored application data.
+2,Learning objectives,30,70,Concept,Validate transport input separately from stored application data.
+3,Where this fits,70,115,Concept,"A request DTO describes the input accepted at the API boundary. Bean Validation constraints state which values are acceptable, and Valid triggers validation when the controller receives the DTO. The domain/storage representation remains a separate concern."
+4,The core model,115,180,Concept,"A valid registration needs a nonblank name, one supported environment, a positive total, and a healthy count between zero and total. The cross-field check handles the relationship between the two counts. Invalid requests return 400 before the handler constructs a successful summary. The starter removes the constraints so the challenge has an observable behavior change."
+5,Demo setup,180,220,Demonstration,Compare the DTO components with a valid request.
+6,Compare the DTO components with a valid request.,220,265,Demonstration,Add individual constraints and the cross-field assertion.
+7,Read the input,265,305,Demonstration,"Send blank-name, zero-total and healthy-greater-than-total requests."
+8,Trace the operation,305,350,Demonstration,Compare the DTO components with a valid request.
+9,Add individual constraints and the cross-field assertion.,350,390,Demonstration,Add individual constraints and the cross-field assertion.
+10,Inspect the result,390,435,Demonstration,"Send blank-name, zero-total and healthy-greater-than-total requests."
+11,Change one value,435,480,Demonstration,Compare the DTO components with a valid request.
+12,Demonstrate the common mistake,480,515,Demonstration,Add individual constraints and the cross-field assertion.
+13,Restore the working demo,515,540,Demonstration,Validate transport input separately from stored application data.
+14,The challenge outcome,540,560,Guided challenge,Restore the constraints so valid input is accepted and each supplied invalid input is rejected.
+15,Challenge acceptance criteria,560,600,Guided challenge,Restore the constraints so valid input is accepted and each supplied invalid input is rejected.
+16,Hint: locate the change,600,645,Guided challenge,Restore the constraints so valid input is accepted and each supplied invalid input is rejected.
+17,Hint: preserve the contract,645,685,Guided challenge,Restore the constraints so valid input is accepted and each supplied invalid input is rejected.
+18,Challenge self-check,685,720,Guided challenge,Valid registration returns 201.; Blank name and zero total return 400.; Healthy count greater than total returns 400.
+19,Solution implementation,720,760,Solution,Valid registration returns 201.; Blank name and zero total return 400.; Healthy count greater than total returns 400.
+20,Solution expected behavior,760,805,Solution,Valid registration returns 201.; Blank name and zero total return 400.; Healthy count greater than total returns 400.
+21,Boundary and failure checks,805,840,Solution,Valid registration returns 201.; Blank name and zero total return 400.; Healthy count greater than total returns 400.
+22,Recap,840,875,Recap and closing,Validate transport input separately from stored application data.
+23,Spring Boot Services,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Spring Boot Services.

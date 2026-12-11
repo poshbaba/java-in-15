@@ -1,0 +1,7 @@
+**/target/
+.env
+.env.*
+!.env.example
+previous-task-definition.txt
+**/probe/*.class
+*.log

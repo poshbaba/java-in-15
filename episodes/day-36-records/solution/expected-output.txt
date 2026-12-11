@@ -1,0 +1,3 @@
+booking-api -> QA: 19/20
+Equal values: true
+booking-api: SUCCESS

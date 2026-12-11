@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Deployment Manager REST API,0,30,Hook,Welcome to Day 50 of Java in Fifteen Minutes with Build with Posh. Today: Integrate a persistent application and simulated deployment API.
+2,Learning objectives,30,70,Concept,Integrate a persistent application and simulated deployment API.
+3,Where this fits,70,115,Concept,"The capstone combines boundary validation, service behavior, consistent errors and PostgreSQL persistence. Register an application, retrieve it, then submit a deployment simulation that references its identifier. The result itself is persisted and can be retrieved by deployment id."
+4,The core model,115,180,Concept,Health at or above 95 is Approved and produces SUCCESS. Health from 80 to below 95 requires review and remains BLOCKED. Lower health is Rejected and BLOCKED. The API records a deterministic simulation; it does not contact ECS or provision a service. Environment filtering reuses Day 42 and remains available through the persistent service.
+5,Demo setup,180,220,Demonstration,Register booking-api with 19 healthy replicas out of 20.
+6,Register booking-api with 19 healthy replicas out of 20.,220,265,Demonstration,Create and retrieve its deployment result.
+7,Read the input,265,305,Demonstration,Repeat with 17 and 15 healthy replicas and verify blocked decisions.
+8,Trace the operation,305,350,Demonstration,Register booking-api with 19 healthy replicas out of 20.
+9,Create and retrieve its deployment result.,350,390,Demonstration,Create and retrieve its deployment result.
+10,Inspect the result,390,435,Demonstration,Repeat with 17 and 15 healthy replicas and verify blocked decisions.
+11,Change one value,435,480,Demonstration,Register booking-api with 19 healthy replicas out of 20.
+12,Demonstrate the common mistake,480,515,Demonstration,Create and retrieve its deployment result.
+13,Restore the working demo,515,540,Demonstration,Integrate a persistent application and simulated deployment API.
+14,The challenge outcome,540,560,Guided challenge,"Execute and document the complete request flow for QA and PROD, including approved, review, rejected, duplicate and missing-resource cases."
+15,Challenge acceptance criteria,560,600,Guided challenge,"Execute and document the complete request flow for QA and PROD, including approved, review, rejected, duplicate and missing-resource cases."
+16,Hint: locate the change,600,645,Guided challenge,"Execute and document the complete request flow for QA and PROD, including approved, review, rejected, duplicate and missing-resource cases."
+17,Hint: preserve the contract,645,685,Guided challenge,"Execute and document the complete request flow for QA and PROD, including approved, review, rejected, duplicate and missing-resource cases."
+18,Challenge self-check,685,720,Guided challenge,All five contracted endpoints work.; Only Approved produces SUCCESS.; Application and deployment results remain in PostgreSQL.; Invalid and missing inputs preserve their error contracts.
+19,Solution implementation,720,760,Solution,All five contracted endpoints work.; Only Approved produces SUCCESS.; Application and deployment results remain in PostgreSQL.; Invalid and missing inputs preserve their error contracts.
+20,Solution expected behavior,760,805,Solution,All five contracted endpoints work.; Only Approved produces SUCCESS.; Application and deployment results remain in PostgreSQL.; Invalid and missing inputs preserve their error contracts.
+21,Boundary and failure checks,805,840,Solution,All five contracted endpoints work.; Only Approved produces SUCCESS.; Application and deployment results remain in PostgreSQL.; Invalid and missing inputs preserve their error contracts.
+22,Recap,840,875,Recap and closing,Integrate a persistent application and simulated deployment API.
+23,Docker Fundamentals,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Docker Fundamentals.

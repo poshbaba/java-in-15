@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Java Streams,0,30,Hook,Welcome to Day 35 of Java in Fifteen Minutes with Build with Posh. Today: Filter and transform a collection without changing its source.
+2,Learning objectives,30,70,Concept,Filter and transform a collection without changing its source.
+3,Where this fits,70,115,Concept,"A stream pipeline describes processing of a source collection. Filter keeps matching elements, map transforms each selected element, and toList collects the results. The pipeline does not run the terminal collection step merely because filter has been written."
+4,The core model,115,180,Concept,The demo selects applications with health at least 95 and then extracts their names. It prints the source size afterward to show that filtering did not remove source elements. The solution adds a PROD filter. Only booking-api satisfies both the health and environment conditions in the supplied data.
+5,Demo setup,180,220,Demonstration,"Identify the source list, intermediate filters, and terminal toList."
+6,"Identify the source list, intermediate filters, and terminal toList.",220,265,Demonstration,Predict the selected names and source size.
+7,Read the input,265,305,Demonstration,Test a filter that matches nothing and distinguish an empty result from an exception.
+8,Trace the operation,305,350,Demonstration,"Identify the source list, intermediate filters, and terminal toList."
+9,Predict the selected names and source size.,350,390,Demonstration,Predict the selected names and source size.
+10,Inspect the result,390,435,Demonstration,Test a filter that matches nothing and distinguish an empty result from an exception.
+11,Change one value,435,480,Demonstration,"Identify the source list, intermediate filters, and terminal toList."
+12,Demonstrate the common mistake,480,515,Demonstration,Predict the selected names and source size.
+13,Restore the working demo,515,540,Demonstration,Filter and transform a collection without changing its source.
+14,The challenge outcome,540,560,Guided challenge,Collect only names of healthy PROD applications. Keep the source collection unchanged.
+15,Challenge acceptance criteria,560,600,Guided challenge,Collect only names of healthy PROD applications. Keep the source collection unchanged.
+16,Hint: locate the change,600,645,Guided challenge,Collect only names of healthy PROD applications. Keep the source collection unchanged.
+17,Hint: preserve the contract,645,685,Guided challenge,Collect only names of healthy PROD applications. Keep the source collection unchanged.
+18,Challenge self-check,685,720,Guided challenge,Selected names are [booking-api].; Original size remains 3.; An unmatched environment yields an empty list.
+19,Solution implementation,720,760,Solution,Selected names are [booking-api].; Original size remains 3.; An unmatched environment yields an empty list.
+20,Solution expected behavior,760,805,Solution,Selected names are [booking-api].; Original size remains 3.; An unmatched environment yields an empty list.
+21,Boundary and failure checks,805,840,Solution,Selected names are [booking-api].; Original size remains 3.; An unmatched environment yields an empty list.
+22,Recap,840,875,Recap and closing,Filter and transform a collection without changing its source.
+23,Java Records,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Java Records.

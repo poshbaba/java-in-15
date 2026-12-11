@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Consistent API Error Responses,0,30,Hook,Welcome to Day 47 of Java in Fifteen Minutes with Build with Posh. Today: Return predictable JSON for expected API failures.
+2,Learning objectives,30,70,Concept,Return predictable JSON for expected API failures.
+3,Where this fits,70,115,Concept,"Consistent API errors let clients inspect a stable code and message instead of parsing framework stack traces. RestControllerAdvice translates expected exceptions into HTTP responses. Missing resources, invalid requests and duplicate names remain distinct cases."
+4,The core model,115,180,Concept,The demo already formats not-found and invalid-input responses. Its non-404 expected error uses a generic ERROR code. The challenge names the duplicate response CONFLICT while preserving status 409. A malformed JSON body and a validation failure both receive INVALID_REQUEST without exposing internal implementation details.
+5,Demo setup,180,220,Demonstration,Request an unknown application and inspect NOT_FOUND.
+6,Request an unknown application and inspect NOT_FOUND.,220,265,Demonstration,Submit malformed JSON and inspect INVALID_REQUEST.
+7,Read the input,265,305,Demonstration,Register a duplicate and give its 409 response a stable CONFLICT code.
+8,Trace the operation,305,350,Demonstration,Request an unknown application and inspect NOT_FOUND.
+9,Submit malformed JSON and inspect INVALID_REQUEST.,350,390,Demonstration,Submit malformed JSON and inspect INVALID_REQUEST.
+10,Inspect the result,390,435,Demonstration,Register a duplicate and give its 409 response a stable CONFLICT code.
+11,Change one value,435,480,Demonstration,Request an unknown application and inspect NOT_FOUND.
+12,Demonstrate the common mistake,480,515,Demonstration,Submit malformed JSON and inspect INVALID_REQUEST.
+13,Restore the working demo,515,540,Demonstration,Return predictable JSON for expected API failures.
+14,The challenge outcome,540,560,Guided challenge,Return code CONFLICT for duplicate-name failures while preserving the other response contracts.
+15,Challenge acceptance criteria,560,600,Guided challenge,Return code CONFLICT for duplicate-name failures while preserving the other response contracts.
+16,Hint: locate the change,600,645,Guided challenge,Return code CONFLICT for duplicate-name failures while preserving the other response contracts.
+17,Hint: preserve the contract,645,685,Guided challenge,Return code CONFLICT for duplicate-name failures while preserving the other response contracts.
+18,Challenge self-check,685,720,Guided challenge,Missing resource is 404 with NOT_FOUND.; Malformed/invalid input is 400 with INVALID_REQUEST.; Duplicate is 409 with CONFLICT.
+19,Solution implementation,720,760,Solution,Missing resource is 404 with NOT_FOUND.; Malformed/invalid input is 400 with INVALID_REQUEST.; Duplicate is 409 with CONFLICT.
+20,Solution expected behavior,760,805,Solution,Missing resource is 404 with NOT_FOUND.; Malformed/invalid input is 400 with INVALID_REQUEST.; Duplicate is 409 with CONFLICT.
+21,Boundary and failure checks,805,840,Solution,Missing resource is 404 with NOT_FOUND.; Malformed/invalid input is 400 with INVALID_REQUEST.; Duplicate is 409 with CONFLICT.
+22,Recap,840,875,Recap and closing,Return predictable JSON for expected API failures.
+23,SQL with PostgreSQL,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: SQL with PostgreSQL.

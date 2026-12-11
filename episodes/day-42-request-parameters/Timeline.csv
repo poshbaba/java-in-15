@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Path Variables and Query Parameters,0,30,Hook,Welcome to Day 42 of Java in Fifteen Minutes with Build with Posh. Today: Read an identifier and filter a resource collection.
+2,Learning objectives,30,70,Concept,Read an identifier and filter a resource collection.
+3,Where this fits,70,115,Concept,A path variable identifies a particular resource. A query parameter can narrow a collection request without changing the resource path. Applications/{id} retrieves one identifier; applications?environment=QA asks for matching collection entries.
+4,The core model,115,180,Concept,"The supplied inventory has booking-api in QA and payment-api in DEV. A missing identifier returns 404. A filter matching no entries returns 200 with an empty list. Those outcomes have different meanings: an empty collection is a successful search, while an absent requested resource is not found."
+5,Demo setup,180,220,Demonstration,Request application 1 and an unknown identifier.
+6,Request application 1 and an unknown identifier.,220,265,Demonstration,Request the full application collection.
+7,Read the input,265,305,Demonstration,Add the environment condition and compare QA with unmatched STG.
+8,Trace the operation,305,350,Demonstration,Request application 1 and an unknown identifier.
+9,Request the full application collection.,350,390,Demonstration,Request the full application collection.
+10,Inspect the result,390,435,Demonstration,Add the environment condition and compare QA with unmatched STG.
+11,Change one value,435,480,Demonstration,Request application 1 and an unknown identifier.
+12,Demonstrate the common mistake,480,515,Demonstration,Request the full application collection.
+13,Restore the working demo,515,540,Demonstration,Read an identifier and filter a resource collection.
+14,The challenge outcome,540,560,Guided challenge,Implement the environment filter while retaining unfiltered listing when the query parameter is absent.
+15,Challenge acceptance criteria,560,600,Guided challenge,Implement the environment filter while retaining unfiltered listing when the query parameter is absent.
+16,Hint: locate the change,600,645,Guided challenge,Implement the environment filter while retaining unfiltered listing when the query parameter is absent.
+17,Hint: preserve the contract,645,685,Guided challenge,Implement the environment filter while retaining unfiltered listing when the query parameter is absent.
+18,Challenge self-check,685,720,Guided challenge,QA returns booking-api only.; STG returns [].; An unknown id remains 404.
+19,Solution implementation,720,760,Solution,QA returns booking-api only.; STG returns [].; An unknown id remains 404.
+20,Solution expected behavior,760,805,Solution,QA returns booking-api only.; STG returns [].; An unknown id remains 404.
+21,Boundary and failure checks,805,840,Solution,QA returns booking-api only.; STG returns [].; An unknown id remains 404.
+22,Recap,840,875,Recap and closing,Read an identifier and filter a resource collection.
+23,Reading JSON Request Bodies,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Reading JSON Request Bodies.

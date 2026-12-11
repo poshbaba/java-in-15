@@ -1,14 +1,27 @@
-# Java in 15 Minutes — Episodes 1–30 — Curriculum
-**Season 1: Java Fundamentals → Object-Oriented Programming → First Application**
+# Java in 15 Minutes — Episodes 1–60 — Curriculum
+**Java fundamentals → console application → backend API → cloud engineering**
 
 This progressive curriculum takes learners with **zero Java experience** from writing their first variable to building a small application using methods, loops, and conditional logic.
 
 Each episode introduces a distinct concept, reinforces earlier skills, and contributes toward the Day 30 Deployment Manager project.
 
 
-> A faceless, beginner-friendly Java series with narration using an AI clone of the creator’s own voice. Learn through a continuing application-and-deployment theme, one concept at a time.
+> A faceless Build with Posh series using Adam — Engaging, Friendly and Bright from ElevenLabs. Learn through a continuing application-and-deployment theme, one concept at a time.
 
-**Audience:** Complete Java beginners. **Baseline:** Java 21. **Lesson length:** Approximately 15 minutes. **Module outcome:** A small console-based Deployment Health Checker.
+**Audience:** Complete Java beginners. **Baseline:** Java 21. **Video contract:** Exactly 15:00, 1920×1080, 30 fps. **Milestones:** Day 10 Health Checker, Day 30 console Deployment Manager, Day 50 persistent API, Day 60 cloud-delivery lab.
+
+
+## Days 31–60 and status definitions
+
+The complete written/source extension is in the [Days 31–60 index](days-31-60.md), with per-episode explanations, objectives, demo/lab files, expected results, challenges, solutions, and recording plans. [STATUS.csv](../STATUS.csv) separates written completion from media and live execution.
+
+- Days 31–50: written/source complete; 40 Java demo/solution projects passed.
+- Days 51–60: written/source complete; offline checks passed; live Docker/AWS/GitHub runs pending.
+- Days 31–60: full narration, decks, MP4s and uploads remain unproduced.
+
+Use the [production guide](../production/README.md) and [current contract](../PRODUCTION-CONTRACT.md) for production requirements. Existing Days 1–30 episode folders and code are preserved. Older episode-specific production notes are historical; they do not override the current Adam voice, exact runtime, slide-count, verification or private-upload requirements.
+
+The original detailed Days 1–30 teaching material follows. Its objectives and runnable examples remain unchanged. Maven remains Day 25, JSON Day 26, and HTTP requests Day 27. The extension teaches lambdas before streams, and keeps Kubernetes outside the sixty-episode course.
 
 ## Contents
 
@@ -33,9 +46,9 @@ java -version
 javac -version
 ```
 
-Both should report version 21. No cloud account, external libraries, build tool, or paid service is needed to run the lessons. “Pods” and “replicas” mean running copies of an application in these examples; environments such as DEV, QA, STG, and PROD mean development, testing, staging, and production.
+Both should report version 21. The initial standalone lessons need only the JDK. Maven is introduced on Day 25; later dependencies are declared in each lesson. Days 1–50 need no AWS account. Days 51–60 have explicit Docker and AWS prerequisites; see [setup](../SETUP.md) and [AWS lab](../AWS-LAB.md). “Pods” and “replicas” mean running copies of an application in these examples; environments such as DEV, QA, STG, and PROD mean development, testing, staging, and production.
 
-Each demonstration below is a complete, independent program. Save it as **Main.java**, then run these commands from its directory:
+The initial standalone demonstrations are complete, independent programs. Save each as **Main.java** and run the following commands from its directory. Maven and multi-file lessons use their own documented project commands:
 
 ```sh
 javac Main.java
@@ -80,7 +93,7 @@ Every episode follows this agreed teaching structure:
 | Solution walkthrough | 12:00–14:00 | Explain the solution |
 | Recap and next episode | 14:00–15:00 | Reinforce learning and preview the next lesson |
 
-These are production targets, not rigid timestamps. Prioritize clarity over filling exactly 15 minutes.
+These six section boundaries define the current 15:00 recording contract. Adjust the script and narration to preserve clarity; do not add long silent filler.
 
 ## Day 01 — Java Variables & Data Types
 
@@ -126,7 +139,7 @@ Healthy: true
 
 **Student challenge:** Create variables describing a cloud environment and print their values.
 
-**Production status:** AI narration script completed.
+**Production status:** Day 1 was last confirmed public on October 12, 2026. The original speech-optimized script is retained as historical material; current production uses Adam and the exact 15:00 contract.
 
 **Important:** Retain the existing voice-optimized Day 1 script.
 
@@ -1082,7 +1095,7 @@ The agreed curriculum decisions are:
 7. **Keep cloud terms as context.** No AWS, Kubernetes, Docker, or deployment experience is a prerequisite.
 8. **Build toward the Day 30 Deployment Manager.** This module establishes procedural foundations. Classes, constructors, OOP, external APIs, Spring Boot, Docker, AWS, CI/CD, and Kubernetes are later stages, not requirements for these ten lessons.
 
-**Production status:** The referenced conversation records Day 1’s narration script as complete and the ten-episode outline, learning objectives, and baseline demos as finalized. Days 2–10 still need full narration scripts and visual storyboards. The challenge solutions, expanded teaching notes, and milestone implementation in this README are supporting additions to that agreed outline; they do not imply that videos have been recorded or published.
+**Production status:** Days 1–12 were last confirmed public in the project record; Day 13 was last confirmed private for review on December 9, 2026. Days 31–60 now have completed written/source packages, with media and live labs still pending. The original teaching examples below remain preserved; a completed outline or written package does not imply a published video.
 
 
 
@@ -1151,7 +1164,7 @@ The course continues through object-oriented programming and a local Deployment 
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -1266,7 +1279,7 @@ Day 10 supplied method inputs and outputs. Day 11 explains their scope; Day 12 o
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -1383,7 +1396,7 @@ Day 11 explained local inputs. Day 12 introduces convenient APIs; Day 13 groups 
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -1506,7 +1519,7 @@ Day 12 organized method signatures. Day 13 defines Application; Day 14 compares 
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -1642,7 +1655,7 @@ Day 13 supplied the class definition. Day 14 uses independent instances; Day 15 
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -1775,7 +1788,7 @@ Day 14 used objects with later assignments. Day 15 initializes them together; Da
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -1912,7 +1925,7 @@ Day 15 initialized objects. Day 16 constrains changes; Day 17 stores several obj
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -2045,7 +2058,7 @@ Day 16 supplied application objects. Day 17 creates a dynamic inventory; Day 18 
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -2167,7 +2180,7 @@ Day 17 handled ordered inventory. Day 18 enables named lookup; Day 19 signals in
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -2283,7 +2296,7 @@ Day 18 handled missing mappings explicitly. Day 19 signals invalid data; Day 20 
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -2411,7 +2424,7 @@ Day 19 created a failure signal. Day 20 responds safely; Day 21 introduces inher
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -2540,7 +2553,7 @@ Days 13–16 built classes. Day 21 models related types; Day 22 expresses shared
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -2655,7 +2668,7 @@ Day 21 used a common parent. Day 22 uses a contract; Day 23 replaces arbitrary e
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -2780,7 +2793,7 @@ Day 22 described behavior. Day 23 constrains environment values; Day 24 loads co
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -2916,7 +2929,7 @@ Day 23 defined valid environments. Day 24 reads external text; Day 25 supplies a
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -3027,7 +3040,7 @@ Day 24 read local text. Day 25 establishes dependency management; Day 26 parses 
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -3184,7 +3197,7 @@ Day 25 manages dependencies. Day 26 loads structured data; Day 27 retrieves an H
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -3343,7 +3356,7 @@ Day 26 parsed configuration. Day 27 requests a health endpoint; Day 28 verifies 
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -3515,7 +3528,7 @@ Day 27 introduced failure cases. Day 28 protects rules with tests; Day 29 record
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 
@@ -3666,7 +3679,7 @@ Day 28 verified behavior. Day 29 records source changes; Day 30 integrates the l
 | Solution walkthrough | 12:00–14:00 | Compare with the reference solution and acceptance criteria |
 | Recap and next episode | 14:00–15:00 | Review the objectives and the continuity note |
 
-These timings are production targets. Keep the challenge card visible briefly and let the learner pause. Larger exercises and capstone practice happen outside the video.
+Use these section boundaries for the 15:00 recording. Invite the learner to pause; larger exercises and capstone practice happen outside the video.
 
 ## Complete topic scope
 

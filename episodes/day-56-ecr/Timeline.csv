@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Publish an Image to Amazon ECR,0,30,Hook,Welcome to Day 56 of Java in Fifteen Minutes with Build with Posh. Today: Publish and identify a versioned container image.
+2,Learning objectives,30,70,Concept,Publish and identify a versioned container image.
+3,Where this fits,70,115,Concept,"A registry image tag helps humans name a build, while a digest identifies its content. The lab repository uses immutable tags so a published version cannot silently point to a replacement. Build for the same CPU architecture as the task definition."
+4,The core model,115,180,Concept,"The push script obtains a short-lived ECR login token through the AWS CLI, verifies the application, builds the image, pushes its new version tag and reads the resulting digest. It does not create the repository or deploy a service; those responsibilities belong to the prerequisite lab and ECS lesson."
+5,Demo setup,180,220,Demonstration,Read the repository URI from the lab stack outputs.
+6,Read the repository URI from the lab stack outputs.,220,265,Demonstration,Set a new version tag and run the publication script.
+7,Read the input,265,305,Demonstration,Record the returned digest and compare a second distinct version.
+8,Trace the operation,305,350,Demonstration,Read the repository URI from the lab stack outputs.
+9,Set a new version tag and run the publication script.,350,390,Demonstration,Set a new version tag and run the publication script.
+10,Inspect the result,390,435,Demonstration,Record the returned digest and compare a second distinct version.
+11,Change one value,435,480,Demonstration,Read the repository URI from the lab stack outputs.
+12,Demonstrate the common mistake,480,515,Demonstration,Set a new version tag and run the publication script.
+13,Restore the working demo,515,540,Demonstration,Publish and identify a versioned container image.
+14,The challenge outcome,540,560,Guided challenge,Publish a second version with a new immutable tag and record both identifiers.
+15,Challenge acceptance criteria,560,600,Guided challenge,Publish a second version with a new immutable tag and record both identifiers.
+16,Hint: locate the change,600,645,Guided challenge,Publish a second version with a new immutable tag and record both identifiers.
+17,Hint: preserve the contract,645,685,Guided challenge,Publish a second version with a new immutable tag and record both identifiers.
+18,Challenge self-check,685,720,Guided challenge,Each tag identifies an uploaded image.; A sha256 digest is recorded.; Reusing an immutable tag is treated as an error rather than overwritten.
+19,Solution implementation,720,760,Solution,Each tag identifies an uploaded image.; A sha256 digest is recorded.; Reusing an immutable tag is treated as an error rather than overwritten.
+20,Solution expected behavior,760,805,Solution,Each tag identifies an uploaded image.; A sha256 digest is recorded.; Reusing an immutable tag is treated as an error rather than overwritten.
+21,Boundary and failure checks,805,840,Solution,Each tag identifies an uploaded image.; A sha256 digest is recorded.; Reusing an immutable tag is treated as an error rather than overwritten.
+22,Recap,840,875,Recap and closing,Publish and identify a versioned container image.
+23,Run Java on Amazon ECS,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Run Java on Amazon ECS.

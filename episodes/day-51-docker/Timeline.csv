@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Docker Fundamentals,0,30,Hook,"Welcome to Day 51 of Java in Fifteen Minutes with Build with Posh. Today: Distinguish an image, container, process, and port mapping."
+2,Learning objectives,30,70,Concept,"Distinguish an image, container, process, and port mapping."
+3,Where this fits,70,115,Concept,"An image is a packaged filesystem and startup definition. A container is a running instance with its own lifecycle. The Java process runs inside the container, while the host reaches it through a published port. The left side of a port mapping belongs to the host; the right side belongs to the container."
+4,The core model,115,180,Concept,"Use the prepared checkpoint image and instructor-provided PostgreSQL fixture. Those prerequisites are supplied explicitly so this lesson can focus on operation. The API waits for its database, exposes its health route, and is removed by the script when the exercise exits. The database fixture and volume remain."
+5,Demo setup,180,220,Demonstration,Inspect the prepared image and startup command.
+6,Inspect the prepared image and startup command.,220,265,Demonstration,Run the API using the supplied network and database fixture.
+7,Read the input,265,305,Demonstration,Reach the same container port through another host port.
+8,Trace the operation,305,350,Demonstration,Inspect the prepared image and startup command.
+9,Run the API using the supplied network and database fixture.,350,390,Demonstration,Run the API using the supplied network and database fixture.
+10,Inspect the result,390,435,Demonstration,Reach the same container port through another host port.
+11,Change one value,435,480,Demonstration,Inspect the prepared image and startup command.
+12,Demonstrate the common mistake,480,515,Demonstration,Run the API using the supplied network and database fixture.
+13,Restore the working demo,515,540,Demonstration,"Distinguish an image, container, process, and port mapping."
+14,The challenge outcome,540,560,Guided challenge,Run the image on host port 8081 while keeping container port 8080. Verify the health response and identify the Java process.
+15,Challenge acceptance criteria,560,600,Guided challenge,Run the image on host port 8081 while keeping container port 8080. Verify the health response and identify the Java process.
+16,Hint: locate the change,600,645,Guided challenge,Run the image on host port 8081 while keeping container port 8080. Verify the health response and identify the Java process.
+17,Hint: preserve the contract,645,685,Guided challenge,Run the image on host port 8081 while keeping container port 8080. Verify the health response and identify the Java process.
+18,Challenge self-check,685,720,Guided challenge,Host 8081 reaches container 8080.; GET /health returns UP.; Stopping the API container does not delete the database fixture.
+19,Solution implementation,720,760,Solution,Host 8081 reaches container 8080.; GET /health returns UP.; Stopping the API container does not delete the database fixture.
+20,Solution expected behavior,760,805,Solution,Host 8081 reaches container 8080.; GET /health returns UP.; Stopping the API container does not delete the database fixture.
+21,Boundary and failure checks,805,840,Solution,Host 8081 reaches container 8080.; GET /health returns UP.; Stopping the API container does not delete the database fixture.
+22,Recap,840,875,Recap and closing,"Distinguish an image, container, process, and port mapping."
+23,Dockerize Spring Boot,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Dockerize Spring Boot.

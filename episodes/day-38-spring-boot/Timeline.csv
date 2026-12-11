@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Your First Spring Boot Application,0,30,Hook,Welcome to Day 38 of Java in Fifteen Minutes with Build with Posh. Today: Start a Java 21 Spring Boot application.
+2,Learning objectives,30,70,Concept,Start a Java 21 Spring Boot application.
+3,Where this fits,70,115,Concept,"Spring Boot starts an application using a main method and auto-configuration based on its dependencies. The Maven project keeps source and resources in the standard layout. CourseApplication is the entry point, and application.properties gives the application a name and port."
+4,The core model,115,180,Concept,Run the project and read the startup output before changing anything. There is no controller endpoint yet. A 404 at the root path does not mean the application failed to start; it means no handler maps that path. The test starts the application and checks the configured name.
+5,Demo setup,180,220,Demonstration,"Locate the Boot parent, Java 21 setting and web dependency in pom.xml."
+6,"Locate the Boot parent, Java 21 setting and web dependency in pom.xml.",220,265,Demonstration,Start CourseApplication and identify the listening port.
+7,Read the input,265,305,Demonstration,Change spring.application.name and restart to verify configuration.
+8,Trace the operation,305,350,Demonstration,"Locate the Boot parent, Java 21 setting and web dependency in pom.xml."
+9,Start CourseApplication and identify the listening port.,350,390,Demonstration,Start CourseApplication and identify the listening port.
+10,Inspect the result,390,435,Demonstration,Change spring.application.name and restart to verify configuration.
+11,Change one value,435,480,Demonstration,"Locate the Boot parent, Java 21 setting and web dependency in pom.xml."
+12,Demonstrate the common mistake,480,515,Demonstration,Start CourseApplication and identify the listening port.
+13,Restore the working demo,515,540,Demonstration,Start a Java 21 Spring Boot application.
+14,The challenge outcome,540,560,Guided challenge,Change the name to build-with-posh-solution and verify the application context reports that value.
+15,Challenge acceptance criteria,560,600,Guided challenge,Change the name to build-with-posh-solution and verify the application context reports that value.
+16,Hint: locate the change,600,645,Guided challenge,Change the name to build-with-posh-solution and verify the application context reports that value.
+17,Hint: preserve the contract,645,685,Guided challenge,Change the name to build-with-posh-solution and verify the application context reports that value.
+18,Challenge self-check,685,720,Guided challenge,Maven tests pass.; The configured name matches the solution value.; The application starts without needing a database.
+19,Solution implementation,720,760,Solution,Maven tests pass.; The configured name matches the solution value.; The application starts without needing a database.
+20,Solution expected behavior,760,805,Solution,Maven tests pass.; The configured name matches the solution value.; The application starts without needing a database.
+21,Boundary and failure checks,805,840,Solution,Maven tests pass.; The configured name matches the solution value.; The application starts without needing a database.
+22,Recap,840,875,Recap and closing,Start a Java 21 Spring Boot application.
+23,Your First REST Endpoint,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Your First REST Endpoint.

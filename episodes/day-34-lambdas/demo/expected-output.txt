@@ -1,0 +1,2 @@
+booking-api: true
+payment-api: false

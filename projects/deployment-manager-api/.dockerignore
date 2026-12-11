@@ -1,0 +1,7 @@
+*
+!target/
+target/*
+!target/deployment-manager.jar
+!probe/
+!probe/HealthProbe.class
+!Dockerfile

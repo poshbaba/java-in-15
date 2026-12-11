@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,AWS Deployment Architecture,0,30,Hook,Welcome to Day 55 of Java in Fifteen Minutes with Build with Posh. Today: Explain the scoped course lab before provisioning it.
+2,Learning objectives,30,70,Concept,Explain the scoped course lab before provisioning it.
+3,Where this fits,70,115,Concept,"The AWS lab separates image storage, application compute, database storage and delivery identity. ECR stores images. ECS Fargate runs the API task. RDS PostgreSQL stores records. Security groups allow the API only from a trusted workstation range and database traffic only from the task security group."
+4,The core model,115,180,Concept,"The supplied CloudFormation template is an explicit prerequisite lab, not an invisible setup step. It starts with zero API tasks until an image exists. RDS credentials are generated and managed through Secrets Manager. The task receives them at launch. A separate delivery role trusts the selected GitHub repository and lab environment through OIDC."
+5,Demo setup,180,220,Demonstration,Trace workstation → API task → private RDS access.
+6,Trace workstation → API task → private RDS access.,220,265,Demonstration,"Locate image, execution role, task role and delivery role separately."
+7,Read the input,265,305,Demonstration,"Review costs, prerequisite OIDC provider, output names and deletion behavior."
+8,Trace the operation,305,350,Demonstration,Trace workstation → API task → private RDS access.
+9,"Locate image, execution role, task role and delivery role separately.",350,390,Demonstration,"Locate image, execution role, task role and delivery role separately."
+10,Inspect the result,390,435,Demonstration,"Review costs, prerequisite OIDC provider, output names and deletion behavior."
+11,Change one value,435,480,Demonstration,Trace workstation → API task → private RDS access.
+12,Demonstrate the common mistake,480,515,Demonstration,"Locate image, execution role, task role and delivery role separately."
+13,Restore the working demo,515,540,Demonstration,Explain the scoped course lab before provisioning it.
+14,The challenge outcome,540,560,Guided challenge,"Annotate the template with request flow, credential flow and the resources that incur charges. Do not provision without account authorization."
+15,Challenge acceptance criteria,560,600,Guided challenge,"Annotate the template with request flow, credential flow and the resources that incur charges. Do not provision without account authorization."
+16,Hint: locate the change,600,645,Guided challenge,"Annotate the template with request flow, credential flow and the resources that incur charges. Do not provision without account authorization."
+17,Hint: preserve the contract,645,685,Guided challenge,"Annotate the template with request flow, credential flow and the resources that incur charges. Do not provision without account authorization."
+18,Challenge self-check,685,720,Guided challenge,API ingress is a trusted /32.; RDS is not public and accepts only task-group traffic.; Initial desired count is zero.; Retained database snapshots and ECR images are included in cleanup planning.
+19,Solution implementation,720,760,Solution,API ingress is a trusted /32.; RDS is not public and accepts only task-group traffic.; Initial desired count is zero.; Retained database snapshots and ECR images are included in cleanup planning.
+20,Solution expected behavior,760,805,Solution,API ingress is a trusted /32.; RDS is not public and accepts only task-group traffic.; Initial desired count is zero.; Retained database snapshots and ECR images are included in cleanup planning.
+21,Boundary and failure checks,805,840,Solution,API ingress is a trusted /32.; RDS is not public and accepts only task-group traffic.; Initial desired count is zero.; Retained database snapshots and ECR images are included in cleanup planning.
+22,Recap,840,875,Recap and closing,Explain the scoped course lab before provisioning it.
+23,Publish an Image to Amazon ECR,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Publish an Image to Amazon ECR.

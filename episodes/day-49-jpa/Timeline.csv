@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Persisting Data with Spring Data JPA,0,30,Hook,Welcome to Day 49 of Java in Fifteen Minutes with Build with Posh. Today: Save and retrieve application records across restarts.
+2,Learning objectives,30,70,Concept,Save and retrieve application records across restarts.
+3,Where this fits,70,115,Concept,"JPA maps an entity to a relational table, while a repository exposes storage operations. The entity is a normal class with a generated identifier and a protected no-argument constructor. It is separate from the request DTO and response record."
+4,The core model,115,180,Concept,The application uses PostgreSQL and a supplied schema with a unique name constraint and valid-count checks. Hibernate validates the mapping instead of dropping and recreating the schema. Tests start real PostgreSQL and a fresh application context to verify records survive an application restart. Restarting the application is different from deleting the database.
+5,Demo setup,180,220,Demonstration,Trace request DTO → service → repository → entity/table.
+6,Trace request DTO → service → repository → entity/table.,220,265,Demonstration,Register an application and verify its row.
+7,Read the input,265,305,Demonstration,Restart the application using the same database and retrieve the saved record.
+8,Trace the operation,305,350,Demonstration,Trace request DTO → service → repository → entity/table.
+9,Register an application and verify its row.,350,390,Demonstration,Register an application and verify its row.
+10,Inspect the result,390,435,Demonstration,Restart the application using the same database and retrieve the saved record.
+11,Change one value,435,480,Demonstration,Trace request DTO → service → repository → entity/table.
+12,Demonstrate the common mistake,480,515,Demonstration,Register an application and verify its row.
+13,Restore the working demo,515,540,Demonstration,Save and retrieve application records across restarts.
+14,The challenge outcome,540,560,Guided challenge,"Demonstrate persistent registration across an application restart, and verify that canonical duplicates are still rejected."
+15,Challenge acceptance criteria,560,600,Guided challenge,"Demonstrate persistent registration across an application restart, and verify that canonical duplicates are still rejected."
+16,Hint: locate the change,600,645,Guided challenge,"Demonstrate persistent registration across an application restart, and verify that canonical duplicates are still rejected."
+17,Hint: preserve the contract,645,685,Guided challenge,"Demonstrate persistent registration across an application restart, and verify that canonical duplicates are still rejected."
+18,Challenge self-check,685,720,Guided challenge,Registered application remains after restart.; Duplicate name returns 409.; Health checks include a database query.
+19,Solution implementation,720,760,Solution,Registered application remains after restart.; Duplicate name returns 409.; Health checks include a database query.
+20,Solution expected behavior,760,805,Solution,Registered application remains after restart.; Duplicate name returns 409.; Health checks include a database query.
+21,Boundary and failure checks,805,840,Solution,Registered application remains after restart.; Duplicate name returns 409.; Health checks include a database query.
+22,Recap,840,875,Recap and closing,Save and retrieve application records across restarts.
+23,Deployment Manager REST API,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Deployment Manager REST API.

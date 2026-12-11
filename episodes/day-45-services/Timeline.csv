@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Spring Boot Services,0,30,Hook,Welcome to Day 45 of Java in Fifteen Minutes with Build with Posh. Today: Move inventory behavior into a service.
+2,Learning objectives,30,70,Concept,Move inventory behavior into a service.
+3,Where this fits,70,115,Concept,"A controller translates HTTP input and output. A service owns application behavior such as normalizing a name, detecting a duplicate, and managing inventory entries. Moving that behavior into a service reduces the controller to delegation."
+4,The core model,115,180,Concept,"This snapshot constructs the service directly so the responsibility split can be understood before dependency injection. The solution trims and lowercases application names and rejects an existing canonical name. Its in-memory store is a sequential teaching implementation, not a concurrency-safe production registry."
+5,Demo setup,180,220,Demonstration,Trace controller → ApplicationService → in-memory inventory.
+6,Trace controller → ApplicationService → in-memory inventory.,220,265,Demonstration,Register and retrieve one application.
+7,Read the input,265,305,Demonstration,Attempt the uppercase equivalent of an existing name and add duplicate detection.
+8,Trace the operation,305,350,Demonstration,Trace controller → ApplicationService → in-memory inventory.
+9,Register and retrieve one application.,350,390,Demonstration,Register and retrieve one application.
+10,Inspect the result,390,435,Demonstration,Attempt the uppercase equivalent of an existing name and add duplicate detection.
+11,Change one value,435,480,Demonstration,Trace controller → ApplicationService → in-memory inventory.
+12,Demonstrate the common mistake,480,515,Demonstration,Register and retrieve one application.
+13,Restore the working demo,515,540,Demonstration,Move inventory behavior into a service.
+14,The challenge outcome,540,560,Guided challenge,Place duplicate detection in ApplicationService and reject BOOKING-API after booking-api has been registered.
+15,Challenge acceptance criteria,560,600,Guided challenge,Place duplicate detection in ApplicationService and reject BOOKING-API after booking-api has been registered.
+16,Hint: locate the change,600,645,Guided challenge,Place duplicate detection in ApplicationService and reject BOOKING-API after booking-api has been registered.
+17,Hint: preserve the contract,645,685,Guided challenge,Place duplicate detection in ApplicationService and reject BOOKING-API after booking-api has been registered.
+18,Challenge self-check,685,720,Guided challenge,First registration returns 201.; Canonical duplicate returns 409.; Listing and id lookup retain the original record.
+19,Solution implementation,720,760,Solution,First registration returns 201.; Canonical duplicate returns 409.; Listing and id lookup retain the original record.
+20,Solution expected behavior,760,805,Solution,First registration returns 201.; Canonical duplicate returns 409.; Listing and id lookup retain the original record.
+21,Boundary and failure checks,805,840,Solution,First registration returns 201.; Canonical duplicate returns 409.; Listing and id lookup retain the original record.
+22,Recap,840,875,Recap and closing,Move inventory behavior into a service.
+23,Constructor Dependency Injection,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Constructor Dependency Injection.

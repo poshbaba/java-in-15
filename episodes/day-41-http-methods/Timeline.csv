@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,HTTP Methods and Status Codes,0,30,Hook,Welcome to Day 41 of Java in Fifteen Minutes with Build with Posh. Today: Choose HTTP methods and response statuses.
+2,Learning objectives,30,70,Concept,Choose HTTP methods and response statuses.
+3,Where this fits,70,115,Concept,"HTTP method and status together express the meaning of a request. GET retrieves, POST creates, PUT replaces a representation, and DELETE removes it. A 201 response represents successful creation. A 204 response intentionally has no response body."
+4,The core model,115,180,Concept,"The supplied example handlers use fixed messages so you can focus on requests and statuses. They are not a stored CRUD system. Call each prepared handler and inspect the status before reading the message. A successful DELETE with an empty body is expected, not a missing JSON document."
+5,Demo setup,180,220,Demonstration,"Send GET, POST, PUT and DELETE to /examples/application."
+6,"Send GET, POST, PUT and DELETE to /examples/application.",220,265,Demonstration,"Record the observed statuses 200, 201, 200 and 204."
+7,Read the input,265,305,Demonstration,Explain why the DELETE response has no body.
+8,Trace the operation,305,350,Demonstration,"Send GET, POST, PUT and DELETE to /examples/application."
+9,"Record the observed statuses 200, 201, 200 and 204.",350,390,Demonstration,"Record the observed statuses 200, 201, 200 and 204."
+10,Inspect the result,390,435,Demonstration,Explain why the DELETE response has no body.
+11,Change one value,435,480,Demonstration,"Send GET, POST, PUT and DELETE to /examples/application."
+12,Demonstrate the common mistake,480,515,Demonstration,"Record the observed statuses 200, 201, 200 and 204."
+13,Restore the working demo,515,540,Demonstration,Choose HTTP methods and response statuses.
+14,The challenge outcome,540,560,Guided challenge,"Create a request/status worksheet for retrieval, creation, replacement and deletion; verify it against the prepared handlers."
+15,Challenge acceptance criteria,560,600,Guided challenge,"Create a request/status worksheet for retrieval, creation, replacement and deletion; verify it against the prepared handlers."
+16,Hint: locate the change,600,645,Guided challenge,"Create a request/status worksheet for retrieval, creation, replacement and deletion; verify it against the prepared handlers."
+17,Hint: preserve the contract,645,685,Guided challenge,"Create a request/status worksheet for retrieval, creation, replacement and deletion; verify it against the prepared handlers."
+18,Challenge self-check,685,720,Guided challenge,Each method has the correct supplied status.; DELETE 204 is recorded as an empty body.; The worksheet identifies that no resource persistence is implemented here.
+19,Solution implementation,720,760,Solution,Each method has the correct supplied status.; DELETE 204 is recorded as an empty body.; The worksheet identifies that no resource persistence is implemented here.
+20,Solution expected behavior,760,805,Solution,Each method has the correct supplied status.; DELETE 204 is recorded as an empty body.; The worksheet identifies that no resource persistence is implemented here.
+21,Boundary and failure checks,805,840,Solution,Each method has the correct supplied status.; DELETE 204 is recorded as an empty body.; The worksheet identifies that no resource persistence is implemented here.
+22,Recap,840,875,Recap and closing,Choose HTTP methods and response statuses.
+23,Path Variables and Query Parameters,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Path Variables and Query Parameters.

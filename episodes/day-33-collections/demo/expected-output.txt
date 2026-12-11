@@ -1,0 +1,3 @@
+Applications: [booking-api, payment-api]
+Unique environments: [QA]
+Booking environment: QA

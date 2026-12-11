@@ -1,0 +1,27 @@
+services:
+  database:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: deploymentdb
+      POSTGRES_USER: course
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U course -d deploymentdb"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  api:
+    image: build-with-posh/deployment-manager:lesson
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      DB_URL: jdbc:postgresql://database:5432/deploymentdb
+      DB_USER: course
+      DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD}
+    depends_on:
+      database:
+        condition: service_healthy
+volumes:
+  pgdata:

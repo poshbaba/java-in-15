@@ -1,0 +1,22 @@
+GET http://localhost:8080/health
+
+###
+GET http://localhost:8080/applications?environment=QA
+
+###
+GET http://localhost:8080/applications/1
+
+###
+POST http://localhost:8080/applications
+Content-Type: application/json
+
+{"name":"booking-api","environment":"QA","totalReplicas":20,"healthyReplicas":19}
+
+### Replace 1 with the returned application id
+POST http://localhost:8080/deployments
+Content-Type: application/json
+
+{"applicationId":1}
+
+### Replace 1 with the returned deployment id
+GET http://localhost:8080/deployments/1

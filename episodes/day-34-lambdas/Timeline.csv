@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Lambdas and Functional Interfaces,0,30,Hook,Welcome to Day 34 of Java in Fifteen Minutes with Build with Posh. Today: Write and apply a Predicate<Application> lambda.
+2,Learning objectives,30,70,Concept,Write and apply a Predicate<Application> lambda.
+3,Where this fits,70,115,Concept,A functional interface has one abstract operation that a lambda can supply. Predicate<Application> represents a boolean test of an Application. The app parameter is the value supplied when test is called; the expression after the arrow computes the result.
+4,The core model,115,180,Concept,"The demo separates a health condition from the calls that apply it. A 95-percent booking application matches, while an 85-percent payment application does not. Changing the predicate changes selection without rewriting the application model. This is an ordinary Java value passed through a familiar method call."
+5,Demo setup,180,220,Demonstration,Read Predicate<Application> and identify the input and boolean result.
+6,Read Predicate<Application> and identify the input and boolean result.,220,265,Demonstration,Evaluate selected.test for each application before running.
+7,Read the input,265,305,Demonstration,Replace the health condition with an environment comparison.
+8,Trace the operation,305,350,Demonstration,Read Predicate<Application> and identify the input and boolean result.
+9,Evaluate selected.test for each application before running.,350,390,Demonstration,Evaluate selected.test for each application before running.
+10,Inspect the result,390,435,Demonstration,Replace the health condition with an environment comparison.
+11,Change one value,435,480,Demonstration,Read Predicate<Application> and identify the input and boolean result.
+12,Demonstrate the common mistake,480,515,Demonstration,Evaluate selected.test for each application before running.
+13,Restore the working demo,515,540,Demonstration,Write and apply a Predicate<Application> lambda.
+14,The challenge outcome,540,560,Guided challenge,Write a predicate that selects QA applications. Apply it to the existing booking/PROD and payment/QA objects.
+15,Challenge acceptance criteria,560,600,Guided challenge,Write a predicate that selects QA applications. Apply it to the existing booking/PROD and payment/QA objects.
+16,Hint: locate the change,600,645,Guided challenge,Write a predicate that selects QA applications. Apply it to the existing booking/PROD and payment/QA objects.
+17,Hint: preserve the contract,645,685,Guided challenge,Write a predicate that selects QA applications. Apply it to the existing booking/PROD and payment/QA objects.
+18,Challenge self-check,685,720,Guided challenge,booking-api produces false.; payment-api produces true.; Use String.equals for the environment comparison.
+19,Solution implementation,720,760,Solution,booking-api produces false.; payment-api produces true.; Use String.equals for the environment comparison.
+20,Solution expected behavior,760,805,Solution,booking-api produces false.; payment-api produces true.; Use String.equals for the environment comparison.
+21,Boundary and failure checks,805,840,Solution,booking-api produces false.; payment-api produces true.; Use String.equals for the environment comparison.
+22,Recap,840,875,Recap and closing,Write and apply a Predicate<Application> lambda.
+23,Java Streams,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Java Streams.

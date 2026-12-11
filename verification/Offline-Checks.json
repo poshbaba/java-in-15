@@ -1,0 +1,9 @@
+{
+  "checks_run": 6,
+  "failures": 0,
+  "errors": 0,
+  "live_docker_executed": false,
+  "live_aws_executed": false,
+  "github_workflow_executed": false,
+  "scope": "Offline syntax, structure, health probe, compiler-negative cases and mocked AWS script control flow; not a live container/cloud deployment."
+}

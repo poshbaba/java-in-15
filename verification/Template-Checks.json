@@ -1,0 +1,7 @@
+{
+  "validator": "cfn-lint 1.63.0",
+  "exit_code": 0,
+  "errors": 0,
+  "warnings": 0,
+  "scope": "Offline schema and rule validation only; no AWS account/region validation or provisioning."
+}

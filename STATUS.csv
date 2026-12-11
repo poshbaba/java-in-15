@@ -1,0 +1,31 @@
+day,lesson,written_source_package,java_tests,offline_configuration_checks,live_docker,live_aws,audio,deck,mp4,youtube_upload
+31,Java Packages,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+32,Access Across Packages,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+33,Choosing Java Collections,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+34,Lambdas and Functional Interfaces,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+35,Java Streams,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+36,Java Records,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+37,Logging with SLF4J,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+38,Your First Spring Boot Application,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+39,Your First REST Endpoint,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+40,Returning JSON from Spring Boot,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+41,HTTP Methods and Status Codes,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+42,Path Variables and Query Parameters,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+43,Reading JSON Request Bodies,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+44,Request DTOs and Validation,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+45,Spring Boot Services,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+46,Constructor Dependency Injection,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+47,Consistent API Error Responses,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+48,SQL with PostgreSQL,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+49,Persisting Data with Spring Data JPA,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+50,Deployment Manager REST API,complete,passed,not applicable,not applicable,not applicable,not started,not started,not started,not started
+51,Docker Fundamentals,complete,shared API checkpoint passed; no lesson-specific Java project,passed,not run,not applicable,not started,not started,not started,not started
+52,Dockerize Spring Boot,complete,shared API checkpoint passed; no lesson-specific Java project,passed,not run,not applicable,not started,not started,not started,not started
+53,Running and Debugging Containers,complete,shared API checkpoint passed; no lesson-specific Java project,passed,not run,not applicable,not started,not started,not started,not started
+54,Docker Compose and PostgreSQL,complete,shared API checkpoint passed; no lesson-specific Java project,passed,not run,not applicable,not started,not started,not started,not started
+55,AWS Deployment Architecture,complete,shared API checkpoint passed; no lesson-specific Java project,passed,not run,not run,not started,not started,not started,not started
+56,Publish an Image to Amazon ECR,complete,shared API checkpoint passed; no lesson-specific Java project,passed,not run,not run,not started,not started,not started,not started
+57,Run Java on Amazon ECS,complete,shared API checkpoint passed; no lesson-specific Java project,passed,not run,not run,not started,not started,not started,not started
+58,CI/CD Pipeline Design,complete,shared API checkpoint passed; no lesson-specific Java project,passed,not run,not run,not started,not started,not started,not started
+59,Build and Test Java with GitHub Actions,complete,shared API checkpoint passed; no lesson-specific Java project,passed,not run,not run,not started,not started,not started,not started
+60,Automated Java Delivery to AWS,complete,shared API checkpoint passed; no lesson-specific Java project,passed,not run,not run,not started,not started,not started,not started

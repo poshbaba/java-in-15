@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Build and Test Java with GitHub Actions,0,30,Hook,Welcome to Day 59 of Java in Fifteen Minutes with Build with Posh. Today: Automate tests and packaging and demonstrate a blocked build.
+2,Learning objectives,30,70,Concept,Automate tests and packaging and demonstrate a blocked build.
+3,Where this fits,70,115,Concept,"GitHub Actions runs a workflow in response to repository events. The Java verification workflow has read-only repository permissions, checks out source, selects Java 21, and runs Maven clean verify. Pull requests can execute tests without receiving AWS deployment credentials."
+4,The core model,115,180,Concept,The workflow belongs in .github/workflows when the package root is placed in a repository. Its action references are pinned to verified commits. The challenge introduces an intentional test assertion failure and observes a nonzero Maven result. Undo the deliberate change before submitting the passing version.
+5,Demo setup,180,220,Demonstration,"Read workflow events, permissions and job steps."
+6,"Read workflow events, permissions and job steps.",220,265,Demonstration,Run the equivalent Maven command locally.
+7,Read the input,265,305,Demonstration,"Commit a temporary failing assertion on a branch and inspect the workflow result, then repair it."
+8,Trace the operation,305,350,Demonstration,"Read workflow events, permissions and job steps."
+9,Run the equivalent Maven command locally.,350,390,Demonstration,Run the equivalent Maven command locally.
+10,Inspect the result,390,435,Demonstration,"Commit a temporary failing assertion on a branch and inspect the workflow result, then repair it."
+11,Change one value,435,480,Demonstration,"Read workflow events, permissions and job steps."
+12,Demonstrate the common mistake,480,515,Demonstration,Run the equivalent Maven command locally.
+13,Restore the working demo,515,540,Demonstration,Automate tests and packaging and demonstrate a blocked build.
+14,The challenge outcome,540,560,Guided challenge,Demonstrate one failed build caused by a test and one passing build after correction.
+15,Challenge acceptance criteria,560,600,Guided challenge,Demonstrate one failed build caused by a test and one passing build after correction.
+16,Hint: locate the change,600,645,Guided challenge,Demonstrate one failed build caused by a test and one passing build after correction.
+17,Hint: preserve the contract,645,685,Guided challenge,Demonstrate one failed build caused by a test and one passing build after correction.
+18,Challenge self-check,685,720,Guided challenge,"The failure is caused by an intentional assertion, not missing setup.; The repaired build passes.; No AWS credentials are required for this CI job."
+19,Solution implementation,720,760,Solution,"The failure is caused by an intentional assertion, not missing setup.; The repaired build passes.; No AWS credentials are required for this CI job."
+20,Solution expected behavior,760,805,Solution,"The failure is caused by an intentional assertion, not missing setup.; The repaired build passes.; No AWS credentials are required for this CI job."
+21,Boundary and failure checks,805,840,Solution,"The failure is caused by an intentional assertion, not missing setup.; The repaired build passes.; No AWS credentials are required for this CI job."
+22,Recap,840,875,Recap and closing,Automate tests and packaging and demonstrate a blocked build.
+23,Automated Java Delivery to AWS,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Automated Java Delivery to AWS.

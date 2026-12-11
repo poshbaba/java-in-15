@@ -1,0 +1,24 @@
+slide,title,start_seconds,end_seconds,section,screen_cue
+1,Reading JSON Request Bodies,0,30,Hook,Welcome to Day 43 of Java in Fifteen Minutes with Build with Posh. Today: Bind an incoming JSON request to a Java record.
+2,Learning objectives,30,70,Concept,Bind an incoming JSON request to a Java record.
+3,Where this fits,70,115,Concept,RequestBody binds incoming JSON to a Java input object. The client must send the expected content type and valid JSON syntax. The record component names define the request fields. The handler uses those values when constructing the response.
+4,The core model,115,180,Concept,This lesson returns a created summary but does not persist it. The local counter allocates a demonstration identifier. Validation constraints are deliberately absent so the next lesson has a clear purpose: JSON binding alone does not establish that a supplied name or count is acceptable.
+5,Demo setup,180,220,Demonstration,Inspect the Registration record and matching JSON fields.
+6,Inspect the Registration record and matching JSON fields.,220,265,Demonstration,POST the sample with Content-Type application/json.
+7,Read the input,265,305,Demonstration,Change the name and count and inspect the returned summary.
+8,Trace the operation,305,350,Demonstration,Inspect the Registration record and matching JSON fields.
+9,POST the sample with Content-Type application/json.,350,390,Demonstration,POST the sample with Content-Type application/json.
+10,Inspect the result,390,435,Demonstration,Change the name and count and inspect the returned summary.
+11,Change one value,435,480,Demonstration,Inspect the Registration record and matching JSON fields.
+12,Demonstrate the common mistake,480,515,Demonstration,POST the sample with Content-Type application/json.
+13,Restore the working demo,515,540,Demonstration,Bind an incoming JSON request to a Java record.
+14,The challenge outcome,540,560,Guided challenge,POST a second application with distinct supplied values and verify a 201 response containing those values.
+15,Challenge acceptance criteria,560,600,Guided challenge,POST a second application with distinct supplied values and verify a 201 response containing those values.
+16,Hint: locate the change,600,645,Guided challenge,POST a second application with distinct supplied values and verify a 201 response containing those values.
+17,Hint: preserve the contract,645,685,Guided challenge,POST a second application with distinct supplied values and verify a 201 response containing those values.
+18,Challenge self-check,685,720,Guided challenge,Response status is 201.; The submitted values appear in the returned summary.; The exercise does not claim that GET lookup or persistence is available.
+19,Solution implementation,720,760,Solution,Response status is 201.; The submitted values appear in the returned summary.; The exercise does not claim that GET lookup or persistence is available.
+20,Solution expected behavior,760,805,Solution,Response status is 201.; The submitted values appear in the returned summary.; The exercise does not claim that GET lookup or persistence is available.
+21,Boundary and failure checks,805,840,Solution,Response status is 201.; The submitted values appear in the returned summary.; The exercise does not claim that GET lookup or persistence is available.
+22,Recap,840,875,Recap and closing,Bind an incoming JSON request to a Java record.
+23,Request DTOs and Validation,875,900,Recap and closing,You have been learning with Build with Posh. Keep learning. Keep building. Next: Request DTOs and Validation.
